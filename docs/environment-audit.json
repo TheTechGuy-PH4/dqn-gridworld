@@ -1,0 +1,82 @@
+{
+  "grid_spec": {
+    "rows": 3,
+    "cols": 4,
+    "step_cost": -0.04,
+    "terminal_pos_rew": [
+      0,
+      3
+    ],
+    "terminal_pos_pen": [
+      1,
+      3
+    ],
+    "wall_pos": [
+      1,
+      1
+    ],
+    "start_pos": [
+      2,
+      0
+    ],
+    "slip_probs": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "observation": "12-entry one-hot vector, including an unused wall-cell slot",
+  "actions": [
+    "up",
+    "right",
+    "down",
+    "left"
+  ],
+  "decision_states": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "state_action_pairs_checked": 36,
+  "transition_table_sha256": "5e326d30f2a636bd1e23a23ebb971192fbf6c214525b51a4e2fac45c2f4f0bd3",
+  "reward_semantics": "terminal arrival: +1 or -1, without step cost; nonterminal move: -0.04",
+  "episode_limit": "caller-enforced truncation, not a terminal state",
+  "environment_rng": "local NumPy Generator / PCG64 with explicit seed",
+  "historical_rng_change": "original used local RandomState / MT19937 with fixed seed 0",
+  "evaluation_isolation": "evaluation constructs fresh environments from the immutable specification",
+  "model_training_performed": false,
+  "learned_policy_performance_evaluated": false
+}

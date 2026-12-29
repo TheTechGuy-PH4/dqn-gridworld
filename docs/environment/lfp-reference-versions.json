@@ -1,0 +1,10 @@
+{
+  "purpose": "Reference versions from the working LFP PyTorch environment",
+  "not_the_dqn_environment": true,
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "numpy": "2.6.0",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "numpy": "2.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "cuda_runtime": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_computation_finite": true,
+  "plot_rendering_passed": true,
+  "model_training_performed": false
+}

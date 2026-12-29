@@ -70,3 +70,24 @@ DQN implementation and matched baselines. Determine the final claims from revise
 evidence. Preserve the white-background MotherLand Technologies IEEE conference
 format used for the LFP paper. Do not claim publication, optimality, robustness,
 or a performance improvement before supporting results exist.
+
+## Environment verification and corrected task foundation — 2026-12-28
+
+- WSL verification passed: Python 3.12.3, PyTorch 2.14.1+cu126, NumPy 2.6.0,
+  Matplotlib 3.11.2, CUDA runtime 12.6, NVIDIA GeForce RTX 4080 SUPER.
+- Explicit GPU matrix multiplication produced finite results; plot rendering
+  passed; pip check reported no broken requirements. Package freeze saved under
+  docs/environment/. These are revised versions, not historical versions.
+- Added a validated immutable grid specification and an exact transition model.
+- Added independent per-scenario evaluation environments and a pure argmax
+  policy adapter; outcomes distinguish goal, negative terminal and timeout.
+- Preserved task movement/reward probabilities. Development parity verification
+  passed all 36 nonterminal state-action pairs against original source helpers.
+- Changed the environment RNG from fixed-seed RandomState/MT19937 to explicitly
+  seeded Generator/PCG64. Equal numeric seeds do not reproduce old trajectories.
+- Added 19 core tests, including isolation of live training state, observations,
+  and RNG state from evaluation. All passed during package development; WSL
+  execution of this package remains pending at installation.
+- R01/R02/R04 are partially implemented at the core level. The old archived
+  trainer remains unchanged; integration into a corrected DQN runner is pending.
+- No revised neural training or learned-policy assessment has occurred.
