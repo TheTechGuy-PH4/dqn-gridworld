@@ -1,0 +1,18 @@
+{
+  "mode": "full",
+  "selected_training_step": 1000,
+  "assessment_role": "monitoring_used_for_checkpoint_selection",
+  "summary": {
+    "episodes": 30,
+    "goal_arrival_rate": 1.0,
+    "negative_terminal_rate": 0.0,
+    "timeout_rate": 0.0,
+    "mean_episode_return": 0.8066666666666668,
+    "mean_discounted_return": 0.7631310053198297,
+    "mean_episode_steps_all_outcomes": 5.833333333333333,
+    "mean_steps_successful_episodes": 5.833333333333333,
+    "mean_blocked_moves_per_episode": 0.5666666666666667
+  },
+  "final_assessment_performed": false,
+  "diagnostic_only": false
+}

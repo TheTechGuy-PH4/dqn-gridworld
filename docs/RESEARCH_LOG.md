@@ -217,3 +217,38 @@ or a performance improvement before supporting results exist.
 - Each run receives 40,000 environment transitions.
 - Full training has not started at this verification point.
 - Reserved final-assessment scenarios remain unevaluated.
+
+## Full training audit and reserved-assessment preparation — 2026-12-28
+
+- All ten 40,000-transition training/monitoring runs completed under registered
+  source commit 34ccde04c8055db091bd01cabab981a4d8380acc. Training index:
+  results/seed-study/331c7a4d84f2f033/index.json.
+- Independently verified all 194 files in the uploaded review snapshot, all ten
+  selected checkpoints and artifact identities, source/configuration records,
+  complete update/episode histories, checkpoint selection, and 12,000 raw
+  monitoring episode records. Selected policies reproduced saved monitoring.
+- CPU checkpoint extraction preserved all nine actions from each saved policy
+  export. Maximum action-value difference was approximately 1.19e-7.
+- All selected checkpoints reached the goal in 30/30 monitoring episodes. Newly
+  calculated known-model expected goal rates range from 96.33% to 98.63%; no
+  checkpoint was changed in response to this audit.
+- Across-seed known-model goal expectation: DQN 97.58% (sample SD 0.59 percentage
+  points), tabular 97.20% (SD 0.48 percentage points). These are model-derived
+  expectations, not reserved sampled-final outcomes or confidence intervals.
+- Added the planned reserved assessment for movement seeds 900000 through 904999,
+  5,000 episodes per selected policy, cap 200, original dynamics and start.
+- The evaluator verifies checkpoint actions before lookup-based simulation and
+  requires the reviewed code, protocol and frozen training evidence committed.
+- A separate hashed ledger stores final outputs, preserves training artifacts,
+  verifies completed reports, and avoids resimulating completed assessments.
+- Development: all 62 tests passed using CPU and explicit small fixture seed
+  sets. The actual reserved final scenario set has not been simulated during
+  development. Desktop tests, dry-run and final execution remain pending.
+
+## Desktop final-assessment verification — 2026-12-29
+
+- All 62 tests passed in WSL; compilation completed successfully.
+- Dry-run verified all ten frozen selected checkpoints and monitoring records.
+- Confirmed 5,000 reserved episodes per selected policy.
+- No reserved scenarios were simulated during this verification.
+- Checkpoint selections remain unchanged following the model-based audit.

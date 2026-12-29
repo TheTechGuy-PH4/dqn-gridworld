@@ -1,0 +1,18 @@
+{
+  "tests_passed": 62,
+  "device": "cpu",
+  "actual_reserved_final_scenarios_simulated": false,
+  "fixture_scenario_seeds": [
+    10,
+    11,
+    12
+  ],
+  "real_snapshot_audited": true,
+  "snapshot_files_verified": 194,
+  "full_runs_audited": 10,
+  "raw_monitoring_episodes_audited": 12000,
+  "new_source_sha256": {
+    "src/dqn_gridworld/final_assessment.py": "a4576c21d26d5c6d501d4e7aab77d7d23535e0a215ef5df9dc4712b25564f207",
+    "src/dqn_gridworld/study_audit.py": "481bf790b8bd0cc0fe6caf61818281a0066ec4b7f5b2a5ea6beb21adcb640464"
+  }
+}

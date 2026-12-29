@@ -1,0 +1,268 @@
+{
+  "study_id": "gridworld-dqn-vs-tabular-v1",
+  "status": "completed",
+  "plan_file_sha256": "331c7a4d84f2f0333f70cd1732e32205b7e057f3adc201c421986bc3780dd6b4",
+  "plan_frozen_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+  "execution_start_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+  "prior_evidence": {
+    "dqn_smoke": {
+      "run_path": "results/dqn/20261229T042754Z-smoke-a8e453e9",
+      "artifact_sha256": {
+        "best-monitoring-evaluation.json": "8e79445a4096b7aa37856760bf4292d69702962c9ca9da3158c927318988dc65",
+        "best-policy.json": "078eb19349f8bb2f87397686b85bf9f39618c591495c94be30079d145e3d4772",
+        "best.pt": "fbfbca8c9e15ff4aec3b273e60c9df79d5b8552221d73f9cdfa86dbeac00a694",
+        "config.json": "4849efe3744e9ce838d413bb7b1eaeb71634639a277c0e6c891103f661fd4b4c",
+        "last.pt": "ef241c301d07d083c175e1c7b2766a7bf3bc5f502af1a6b0c6820f89b87ae32d",
+        "loss.csv": "afb71ccbbd7af31509e141185dcc49d011a0ea583ff124e7b568b4738182469d",
+        "metrics.json": "4b5d007e14ff5a6df353ac5a8008098c4875b9f245d5773eefddf2cb831763f5",
+        "monitoring-evaluations.json": "521ded88031f2f377fd4f1dd0762c2c7b49e140a9c4f5147b1bac5a4626e7391",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "run.json": "891f55db037c9310a51530293d76626c98886b485a3f77f917f23f5f74204ac2",
+        "training-episodes.csv": "ebc03b26edb80f5f45097f1041db8be14d6b123f39cdd5251ca7707a5fdb6a64"
+      }
+    },
+    "model_reference": {
+      "run_path": "results/references/20261229T050302Z-exact-model-e79feb0d",
+      "artifact_sha256": {
+        "config.json": "54165fac37c669d9a18d062f40a6d9b765568a9f5f6088c106a230d4a80e4097",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "planned-policy.json": "f9834dd28ad41faf258a072ad5e3b02f4c87999cdb5f4a8d85e0dba077b7b217",
+        "reference-metrics.json": "5493670390be2d20d7b6c9a1b70bc07e7f0a50d24044f3dc98b98a57c7caf6ed",
+        "run.json": "19506d3d7f81afbbc77992ff7d5b6ec63a1131d128a42536620d8fc8b1e5c39d",
+        "transition-table.json": "b43a03195d0d2f94235d701cc746cd679d06f5d545572ceaceaa592ab251adf7",
+        "uniform-random-policy.json": "e335d4629d873ad2388ae407e3138a1cb96e7de872e5629eeece6a04584083df"
+      }
+    },
+    "tabular_smoke": {
+      "run_path": "results/tabular/20261229T050320Z-smoke-f74c0796",
+      "artifact_sha256": {
+        "best-monitoring-evaluation.json": "38076d13df5e3a9b0a8a12ec071810d1fd569ccd7a3f4fa3b1b7d39a7bd0f92d",
+        "best-policy.json": "e1aba8ae4ed595b13a7db8c558abf121f91e5af8f2fd06555865b90e67e270ba",
+        "best.npz": "65b011a8c2ae77d0653421741a5a74109f9a7820a70292c2768414c3fa447479",
+        "config.json": "b207bc0cc1e73363d520d8d18462953a8595f86f25201da72c33d9500366dd1c",
+        "last.npz": "ae46f5469ffbf5d452870a107b62615236f1981fd35e71461dcb30a6fee8b88d",
+        "metrics.json": "dc0a8dc4e0efd917d6830d1b8dbad0112697214a6fc369515272217f9459e5d3",
+        "monitoring-evaluations.json": "a04d123ca5d4b40387341ecc1560f68bce006819c8a0e912cbc3411b90c74d49",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "run.json": "d0ee849cced4a9113b3d6e9dc794b5de1ccabba3ac665fa1c6a7619f5b62a090",
+        "training-episodes.csv": "d7007c4fe0126289be85a2c089672ca60b92fc098ffbc260bf99ca3ffed6f5f0",
+        "updates.csv": "193b462bff79d9d517d0146d5affb0aeab09ef060eaced51ba736b9989f3eacc"
+      }
+    }
+  },
+  "completed_runs": [
+    {
+      "key": "dqn-seed-7",
+      "family": "dqn",
+      "seed": 7,
+      "run_path": "results/dqn/20261229T051646Z-full-d97bb835",
+      "config_sha256": "ead13a6c7a70a3f035c7e05c34310093de1650c22b90fb44ab7814bec5c0eece",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "609e8ab2b0ca5be1502b6f093121f80cf7c18407d95368c54781ac6f621f4c91",
+        "config.json": "dbce051e631315be0781d7c080f10ea785b76a6a3f414a51c8a5dd35932793c9",
+        "metrics.json": "9da304781d8d1d43c958b0f83cd2e414cc08bad7906be94d97157fccc09ed2be",
+        "best.pt": "0e2e62e0c7f24ea58141e23bcd2c2e0464c7b3e3c6ae9e671e2f7a9a73b2d20c",
+        "last.pt": "e4c906153bf017b6707b4b73a90948b7f76976a26c76a9a7ff93c2f29a3794b7",
+        "loss.csv": "8d11cde3cd484e9d4f36d6fee93b0930acbc67f8de1dfd7cb7f0568f5a538745",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "fac4adc7ed3bc093556a9443e2185966586b4b1aa3cc6efe4849da5038ac80f1",
+        "monitoring-evaluations.json": "ad5a6eaf8874e4066af2022ed72c2084a20f395b945bcf0ecdcb1d9bc3603831",
+        "best-policy.json": "6536ef412ce18386387fe81d24ee81621d05bb113115056d0af3a12c7c95044f",
+        "best-monitoring-evaluation.json": "26cf156fede0c0d0b04598e143019e3b10f97e8a54222c3a84b04f538b4b9bf1"
+      }
+    },
+    {
+      "key": "tabular-seed-7",
+      "family": "tabular",
+      "seed": 7,
+      "run_path": "results/tabular/20261229T051912Z-full-9a956f79",
+      "config_sha256": "1c42bb2bc8c77cebc10b0ca2f07628305654e5c1064f7db8e5e4d8fd7d192926",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "e13da8244c7dbbaa3bee3366644f3f5d473de4902ba55f20de41c133c71fe6b8",
+        "config.json": "56eae4807502293f38be8b7fde563b8269d5b454fe11237b2886c01987300e3b",
+        "metrics.json": "ceb53f5ef380a77463b872d3b08a7f38411978a0eff5d8adbf993d38dc984050",
+        "best.npz": "b85a28514750376193bcd29c54b1ac358d6be2b10376bc8277fcd994b9d66898",
+        "last.npz": "3def71924a79cac3b92b87df36e0024876a150690841ab40f45e38dec6b18843",
+        "updates.csv": "3d1fcb8ac9369740ab4039d7b37d92b84e88b7239f3dcc5a96ca4d51339d4f42",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "524f86583fecd2ff1ea71646fa9281cad1d1f4a9581d78f84aa4c630db5903e1",
+        "monitoring-evaluations.json": "4cc05e11f564c72eb94d52039b093c40947d87edf1f86d45f9c3b8b66736b049",
+        "best-policy.json": "cf1d823ccee9e7875630ea872d7540cdb9a98e55d03dd970f8e7fe90d4ac0ae3",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "dqn-seed-21",
+      "family": "dqn",
+      "seed": 21,
+      "run_path": "results/dqn/20261229T051916Z-full-0b58e8cd",
+      "config_sha256": "e02e85ae2b0a7eac927907399db9d6d62ed225d4727b6e1486d1a72364520287",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "b5e80036b114492fdeb94feadf382a79f2fb6c0008e1cb491d5b296b55adac68",
+        "config.json": "97587f520dbea639590acab67febfe97fef28e880afc5d6c49af960edf78e533",
+        "metrics.json": "e83dbae3aa40a80c87ef732d79124fe34704f268a3c786f780cd62b38919d812",
+        "best.pt": "fda51402d4bf01a1d31d18f578ef5529995e1f6553622a8ea56013e64f633618",
+        "last.pt": "7aa2505558eb4cf641ab4870c7e22293cc2d02bebca74639837b0190c95e9539",
+        "loss.csv": "067bd6412778ae2d73ac3cdd0ea215420f1503172869ed95e1982774cd4b915d",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "71faf4f819af649239edd4c382b204477b77374b0aaf173140d678dcc74d812c",
+        "monitoring-evaluations.json": "ae226b775bf44792b5b788aa7bbaf541921fc67ae18286052ddb8bb02fa06f64",
+        "best-policy.json": "7a7427cf3f375164f0a11e39ee715e942df060e767a5c8d0c5f70433a110eb86",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "tabular-seed-21",
+      "family": "tabular",
+      "seed": 21,
+      "run_path": "results/tabular/20261229T052141Z-full-53f74cf1",
+      "config_sha256": "afb582f5479fdec8825be4bf0f4293264f3cac57864d88f798854f95a8723e38",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "483db657e7cd4246b110b479244ef93a28d27d26a98061d00741f8a860884c47",
+        "config.json": "8872e9bee1172046a23926d7c847cb009e9b8d5c4039bcae5a3494ec2b3bed2a",
+        "metrics.json": "ceb53f5ef380a77463b872d3b08a7f38411978a0eff5d8adbf993d38dc984050",
+        "best.npz": "910339853ea90ee14b73a2d46f1505f6cbaf030e627ed490256fe3e30771b462",
+        "last.npz": "0ce72f09565b128c8ec8a3c2280e9bdd1e607aba29e3b6ac51d797d130731425",
+        "updates.csv": "352b40464fdd722128c17e3fe57f152802a20bbd4243f76b2c05f677b9db883b",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "e1545cd48b3786b97fca9d0bbd70bb7f96dbabf05b9bfd343c0a8a5485fc87b8",
+        "monitoring-evaluations.json": "fcbd7d2d1aa71d1f5b8816aff39e42ca6a6ac8e152504871f351f2589008a9e4",
+        "best-policy.json": "78483b9dea0047ba9fddee450bd2fe60d84ba8e35fa61c38b710cb3d614d056a",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "dqn-seed-42",
+      "family": "dqn",
+      "seed": 42,
+      "run_path": "results/dqn/20261229T052145Z-full-bda90fe0",
+      "config_sha256": "515100b3ca0e593e8026a1faebf1408b8284bd771842cd5533145b15cef4928a",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "f4bd4c443099af26357284237c02cda55b07f3616538b5ec9d6b383c8293459b",
+        "config.json": "89438cbc8c14976fb493d657e1765007831b2871f924663724b0acd6b8427d05",
+        "metrics.json": "e08c846495a5d92a2c07809a0d8d2de10d0257171cbcdb9b74a2f9ea9bc25a89",
+        "best.pt": "3809c502d2a824c2fe837f783bfe01ea1a9a944486183fac4a2faf30d9663a3a",
+        "last.pt": "baa82faae337f4643c45f35e8830780f13f3feaea4e401c4bf163649758ea0cb",
+        "loss.csv": "3974cf5725926faff87c7403180c8bb591670a78200c7fbee11ea24cc3a1a965",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "7f4025b451f2b1088f2ec9ae3a222bbcde2668e4ea88b74bb578e761c59e5671",
+        "monitoring-evaluations.json": "9fe996ec4f0eac9284be89909429dd84bb51335d9635e86b8ad08a8b04e9f1df",
+        "best-policy.json": "6c0af0ee917823dcf991f3773b5165636e6cef32373ab3d32d04a221898faee9",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "tabular-seed-42",
+      "family": "tabular",
+      "seed": 42,
+      "run_path": "results/tabular/20261229T052412Z-full-94623b97",
+      "config_sha256": "89c0f4291d547aef004cd0c29fd82132e70c9fac0baa9ae04b54fa3f1aa859d3",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "31b04975139d59b74ad3aa406af2e1c2177b4d796c093243cb4319d2b5eb8e0a",
+        "config.json": "6ecfcc520133d4d4aef9a5b818880454f1a24f88a42d4abfe18e8379f1be674c",
+        "metrics.json": "ceb53f5ef380a77463b872d3b08a7f38411978a0eff5d8adbf993d38dc984050",
+        "best.npz": "842d6abc8669f432e3f430d1fc1b8dab5ae8d2ac3807c412ac3ee8a519eb8c0a",
+        "last.npz": "d40669441c1d56f0ed8cab2580a8ed001e4e0062e6f73006f14c4492be1de512",
+        "updates.csv": "7e925ea4ae07d79655ded5e322eaf4fc592ab5b4fd48676fabe0715f683dc735",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "50c2d3289d61cf85b0fa3000ab86e3ce38453417a013d9ef0503ab1c0427ed31",
+        "monitoring-evaluations.json": "d1d9ee4fe8bd346d341dd0fb8291cdc8ce2d2d9db16395f490da6f3a628c70cc",
+        "best-policy.json": "af715aa322d17d6be7fe24234a3b2b28862b7f449d01ca22e9e12af8ddfb427e",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "dqn-seed-84",
+      "family": "dqn",
+      "seed": 84,
+      "run_path": "results/dqn/20261229T052416Z-full-b2ae15f3",
+      "config_sha256": "7f78595e53d0bed6aebb45062f97fbb6df23536687a9324cc6d36fb5dff8a07d",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "c9d88c1ed4ad34d0dcb779ef88346ff8336a7a66cef47158faa4ace0ec801149",
+        "config.json": "bd45b906ff7ba067bc200574a194b839285729915f025488c1fb805634b94ccd",
+        "metrics.json": "e83dbae3aa40a80c87ef732d79124fe34704f268a3c786f780cd62b38919d812",
+        "best.pt": "a089d666845b9c987e309cd18eeda838cf05b4be3bf9d50bc39dda47a5a0236a",
+        "last.pt": "2d4f1c04dbdd5c917e207a2e9e037f6910264602921be0b77d14551009af9e1f",
+        "loss.csv": "36c3795dccbf240effc3ebb100af57e9fbf2d8026b8fc8d46bd0e17a1910e0e4",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "d1892e0a567d66fce79f3560455d9ccea7ddbfd1e7fb6a6fae29f607296f429f",
+        "monitoring-evaluations.json": "acca27aed845931c5497e211bc3bd9e1ce98cc0dfaa5ccba41d76470b95da69d",
+        "best-policy.json": "bf531ad16ad5f2d2354463c7e9cb0b23c83b7b65df3a19191116958bb2152b7b",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "tabular-seed-84",
+      "family": "tabular",
+      "seed": 84,
+      "run_path": "results/tabular/20261229T052639Z-full-a6440e67",
+      "config_sha256": "429e817f6ff7e639625ad91c478196ee8577cab114e2e68b62eca3fda17f3e7e",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "85d46d88af68d00d6062c22f95c81319f4355ac968b305d9f886287237fa06a2",
+        "config.json": "221b6e9e0f67c8420c2196a213a8f1aa88be4d21ecb36540b7d989e6b39ca66c",
+        "metrics.json": "ceb53f5ef380a77463b872d3b08a7f38411978a0eff5d8adbf993d38dc984050",
+        "best.npz": "b59d37c87a0b863f7a6ef426a0a18963e58247f29afb2617b7199155994a2f14",
+        "last.npz": "d82caf06720223d5575d3d6bfa47135b25b81dd0318cd34f6689e8de61a363a6",
+        "updates.csv": "c1fdf24247da4a6a206d849404809df9664e42d2bbf21b05c205410a85f5f86d",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "8061dcfc8f54490795791a5367cee4ead8737f75a7952fb8a60bd6af9976b66b",
+        "monitoring-evaluations.json": "89901d3918647911c21c149823555f1b02315f4232aea556519c6758d712b2c3",
+        "best-policy.json": "cfa4ca890f7fdf38a347a44944113c8636ecb0019ed7dd976e8c606f4a129d63",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "dqn-seed-2026",
+      "family": "dqn",
+      "seed": 2026,
+      "run_path": "results/dqn/20261229T052643Z-full-b9766acc",
+      "config_sha256": "f806d9f839dcb5594fd30ebd706344fddb00afea860228e8a22852a1bcf5d59f",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "cbab0af6c54c708101244c294e97bab53dae3c90658ba34dcfae36c13122c2f4",
+        "config.json": "9ea5c1abff057dc509574401e10c38903ba18476c099fb5789706b259e787dde",
+        "metrics.json": "e83dbae3aa40a80c87ef732d79124fe34704f268a3c786f780cd62b38919d812",
+        "best.pt": "f412339c8001c8cab9bba9a373f53a22d0cf8fff13ea4bec26b64c1c5b6b5fb0",
+        "last.pt": "dfdaebc91bd8ee3df7ccdc3cb486e9dce421883d33ac0578949de7c94a7d6557",
+        "loss.csv": "5562ab72441f31155f7365f13c4fac251cdc94320f914b61785da4a82acd43fb",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "8606d239e15de9fea3aca4729816ad9de7851312a4c1a196df1cce68deaa9bbd",
+        "monitoring-evaluations.json": "080fccebf955340fff2afd6adf72bfd3f6fa07c396a0443c207ee159554281e9",
+        "best-policy.json": "31f131729d6a587349feb63b524b6e3fb9297e75ff2f9759680322a0cb5241fc",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    },
+    {
+      "key": "tabular-seed-2026",
+      "family": "tabular",
+      "seed": 2026,
+      "run_path": "results/tabular/20261229T052907Z-full-f3b0d818",
+      "config_sha256": "59a1b5c928db677fc74e0ed12b66fa673f289d3e8f9ef8f8543998bf54463c0e",
+      "source_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+      "artifact_sha256": {
+        "run.json": "786474fc0db9869e9985385238fcbc2228081302fd1ba5e906c0e88dc14b996f",
+        "config.json": "24ebe637800659de89568e7ec034d59eda2ca378c38dd6cecedf822b076fc054",
+        "metrics.json": "e83dbae3aa40a80c87ef732d79124fe34704f268a3c786f780cd62b38919d812",
+        "best.npz": "79ca53d03527657682a9bf674450e6973a2a1024c3e17ce076adada614b68953",
+        "last.npz": "3ffe02595f26dbf6cb859042c687dd9c83fe98796ba81a6323ebbe1ecb8c04fa",
+        "updates.csv": "689ae394360a9b7dd7319198a1b1e38205b308f7c324b639dc596dea3486cc2c",
+        "packages.txt": "63ad3ef817dbfdc4473688b859682b8bad6cb20a34472a7fbedb5c1fb247a9e0",
+        "training-episodes.csv": "52006a67e8bf05db4ae69ff9afebc5f05077a182ed1ea47ae19e49ea1baac650",
+        "monitoring-evaluations.json": "63c141e8ced13c70eeb796e9da045209826935ca83ece2a70447e33c5fe609f2",
+        "best-policy.json": "30a1fb1bf02f35687358349bdfd2ebf7232c5b567315f9851787213145a453d8",
+        "best-monitoring-evaluation.json": "e0b147b2dd53659e5ce667b4d3fbe9cd55848fbbbcb956b1ff6fe82be71c5fb2"
+      }
+    }
+  ],
+  "active_job": null,
+  "final_assessment_performed": false,
+  "updated_utc": "2026-12-29T05:29:08.938005+00:00"
+}

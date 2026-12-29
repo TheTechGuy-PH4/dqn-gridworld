@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "family": "tabular",
+  "run_id": "20261229T052639Z-full-a6440e67",
+  "mode": "full",
+  "status": "completed",
+  "started_utc": "2026-12-29T05:26:39.827034+00:00",
+  "git_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+  "git_status_before_run": "?? results/dqn/20261229T051646Z-full-d97bb835/\n?? results/dqn/20261229T051916Z-full-0b58e8cd/\n?? results/dqn/20261229T052145Z-full-bda90fe0/\n?? results/dqn/20261229T052416Z-full-b2ae15f3/\n?? results/seed-study/\n?? results/tabular/20261229T051912Z-full-9a956f79/\n?? results/tabular/20261229T052141Z-full-53f74cf1/\n?? results/tabular/20261229T052412Z-full-94623b97/",
+  "config_sha256": "429e817f6ff7e639625ad91c478196ee8577cab114e2e68b62eca3fda17f3e7e",
+  "source_sha256": {
+    "src/dqn_gridworld/__init__.py": "2a8c1b43f6d15a69819a5dece40cfb868053ca864437c3b07f91527f47d000c6",
+    "src/dqn_gridworld/agent.py": "0ae4c9161575412bb60c885500a2917bfcd59b268b157987fe5bb02766c0e1ff",
+    "src/dqn_gridworld/baselines.py": "8d51320ba435da7a084cc4e42db1165c54992a3e2ee54297ea2117962700a261",
+    "src/dqn_gridworld/config.py": "f33451d03690ddd39e7f14228e358503760baf9e09f38fbf3888acced88824bd",
+    "src/dqn_gridworld/environment.py": "c191cbf64e70c648e6ae25872fcaccbbff521d5d4b31ce0f5fcc036e539b8e6b",
+    "src/dqn_gridworld/evaluate_checkpoint.py": "7dc635985c7e5b4a6bc359e3bc15313801a491ebb87552ce03b8a0bfc903153a",
+    "src/dqn_gridworld/evaluation.py": "be6adc282d76a22913a9cfa42a2b6d77f102b3511602fc13ed0695de7e611ea5",
+    "src/dqn_gridworld/planning.py": "80850d64da6603f42f80897626268ad75478a9395d2dd92cc999dabbcc2d19eb",
+    "src/dqn_gridworld/records.py": "724152c5a5aa6ea54d377878ddd42bb7b4b6e86ca48e505c6967e0d481de351b",
+    "src/dqn_gridworld/replay.py": "e4544110d683bc9411127a386c63b41cf0871849ae177fce4aa3d4f1555f1fef",
+    "src/dqn_gridworld/study.py": "ebe71a72a7845b5b592025fd9e8e4c8aaa4f6d989589f80ce2f339cc575d0b9f",
+    "src/dqn_gridworld/tabular.py": "9aeca510ef9a1dd49c63499fa3f87136b8115bcd35c3bd9169c5e68026d55b8b",
+    "src/dqn_gridworld/train.py": "736271e3b88823b9dd47d585d1e19b2f33658fc24a24b0186415e1ad808db3a9"
+  },
+  "python": "3.12.3",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.6.0",
+    "torch": "2.14.1+cu126",
+    "matplotlib": "3.11.2"
+  },
+  "device": "cpu",
+  "final_assessment_performed": false,
+  "training_seed": 84,
+  "stream_seeds": {
+    "environment": 1736712636,
+    "exploration": 3824514236
+  },
+  "algorithm": "online tabular Q-learning",
+  "precision": "float64",
+  "diagnostic_only": false,
+  "checkpoint_selection": "maximum monitoring mean_discounted_return; earliest tie",
+  "selected_training_step": 1000,
+  "updates": 40000,
+  "monitoring_evaluations": 40,
+  "completed_training_episodes": 3471,
+  "unfinished_training_episode_steps": 6,
+  "checkpoint_restoration_verified": true,
+  "elapsed_seconds": 2.240231046998815,
+  "completed_utc": "2026-12-29T05:26:42.266356+00:00"
+}
