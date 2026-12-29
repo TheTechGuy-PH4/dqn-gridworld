@@ -1,0 +1,15 @@
+{
+  "tests_passed": 47,
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.3.5",
+  "full_comparative_training_performed": false,
+  "final_assessment_performed": false,
+  "scope": "Development diagnostics; not user-project comparative results.",
+  "new_source_sha256": {
+    "src/dqn_gridworld/baselines.py": "8d51320ba435da7a084cc4e42db1165c54992a3e2ee54297ea2117962700a261",
+    "src/dqn_gridworld/planning.py": "80850d64da6603f42f80897626268ad75478a9395d2dd92cc999dabbcc2d19eb",
+    "src/dqn_gridworld/records.py": "724152c5a5aa6ea54d377878ddd42bb7b4b6e86ca48e505c6967e0d481de351b",
+    "src/dqn_gridworld/tabular.py": "9aeca510ef9a1dd49c63499fa3f87136b8115bcd35c3bd9169c5e68026d55b8b"
+  }
+}

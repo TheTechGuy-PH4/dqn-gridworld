@@ -143,3 +143,35 @@ or a performance improvement before supporting results exist.
 - Saved source hashes match the current implementation.
 - This was a diagnostic smoke run, not a performance experiment.
 - Final independent policy assessment was not performed.
+
+## Provenance confirmation and navigation baselines — 2026-12-28
+
+- Author confirmed that the original project was a Reinforcement Learning in
+  Robotics course assignment and that he wrote the Python implementation himself.
+- Desktop CUDA smoke run 20261229T042754Z-smoke-a8e453e9 was verified against
+  source commit 6eab64a and recorded in commit dfe7a42. It remains diagnostic only.
+- Added a known-model transition representation, discounted value iteration with
+  recorded numerical residual, and exact-model expected outcomes under a step cap.
+- Added uniform-random movement expectations without sampling evaluation episodes.
+- Added a tabular Q-learning baseline with alpha 0.1 and zero-initialized float64
+  table. It shares task settings, monitoring seeds and environment-step budget with
+  DQN, but updates from step 1 without replay or a neural target network.
+- Tabular best checkpoint selection matches DQN's monitoring discounted-reward
+  criterion, with earliest tie. Goal, failure, timeout and route measures remain
+  separate from that selection score.
+- The planning reference sees the full model; learners see sampled transitions.
+  Its discounted-reward objective does not imply a goal-rate upper bound.
+- Existing DQN source files and historical archive remain unchanged.
+- All 47 tests passed during development on CPU, including exhaustive short-path
+  checks of analytical episode metrics. Desktop execution of the new tests remains
+  pending at installation. Full comparative training and final assessment have not
+  occurred; the repeated-seed protocol is the next research milestone.
+
+## Desktop baseline verification — 2026-12-28
+
+- All 47 tests passed in the WSL environment.
+- Source, scripts, and tests compiled successfully.
+- Verified analytical navigation outcomes, tabular learning updates,
+  checkpoint restoration, and evaluation isolation.
+- Standalone reference calculation and tabular smoke execution remain pending.
+- No full comparative training or final policy assessment has occurred.
