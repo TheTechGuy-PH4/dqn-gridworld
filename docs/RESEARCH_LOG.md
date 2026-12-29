@@ -287,3 +287,20 @@ or a performance improvement before supporting results exist.
 - Source, scripts, and tests compiled successfully.
 - No training or final-assessment simulation was repeated.
 - GitHub publication and CI verification remain pending.
+
+
+## Paper readability and release-status revision — 2026-12-29
+
+- Audited the current paper and README against natural prose, beginner-accessible
+  variable explanations, and removal of active draft status.
+- Added project-specific explanations of inputs, outputs, random seeds, model
+  checkpoints, learning settings, and the meaning of reported outcomes.
+- Added a worked cursor-error or navigation-reward example and a reader guide.
+- Changed active paper status to RESEARCH REPORT, retaining the white MotherLand
+  IEEEtran conference layout and the unbranded layout reference.
+- Preserved numerical results, study limitations, assistance disclosures,
+  historical artifacts, training source, configurations, and saved assessments.
+- Added a read-only public-readiness scanner covering reachable Git history.
+- A completed independent report does not imply peer review or IEEE acceptance.
+- Final desktop history screening, CI, and visibility confirmation are recorded
+  separately after the repository update.

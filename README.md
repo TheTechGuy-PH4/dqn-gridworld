@@ -105,8 +105,13 @@ The helper prints the next command, reuses the active interpreter, and copies so
 
 ## Scope, provenance and citation
 
-Phillip Hogan wrote the original course implementation. ChatGPT assisted with revised code, tests, audits, documentation and manuscript drafting. The [provenance record](docs/PROJECT_PROVENANCE.md) documents that distinction. No external training dataset is needed.
+Phillip Hogan wrote the original course implementation. ChatGPT assisted with revised code, tests, audits, documentation and manuscript preparation. The [provenance record](docs/PROJECT_PROVENANCE.md) documents that distinction. No external training dataset is needed.
 
 The manuscript is an independent research work, not a peer-reviewed publication or IEEE endorsement. The branded edition uses IEEEtran conference typography and a white MotherLand header; the [unbranded layout](paper/ieee-submission-layout.pdf) removes that branding. A specific venue's instructions still govern submission.
 
 The project currently has no selected distribution license. Citation metadata is provided in [CITATION.cff](CITATION.cff). No paper DOI or publication acceptance is claimed.
+
+
+## Reading the experiment
+
+Start with the [plain-language reader guide](docs/READER_GUIDE.md) for the project question, measurement meanings, training settings, and limits of the findings.

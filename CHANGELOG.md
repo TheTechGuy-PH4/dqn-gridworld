@@ -1,5 +1,12 @@
 # Change record
 
+## Paper readability revision — 2026-12-29
+
+- Explain experiment settings and outcomes in project terms, with worked examples.
+- Add a beginner-oriented reader guide and remove active draft status.
+- Rebuild branded and unbranded IEEEtran papers; numerical evidence unchanged.
+- Add read-only screening of reachable Git history before public visibility.
+
 ## 0.1.0 — 2026-12-29
 
 - Preserved the 26-file original course project with byte-level provenance.
@@ -13,3 +20,4 @@
 - Added the white-background MotherLand Technologies IEEE conference manuscript and unbranded layout reference.
 
 The original training environment and raw numerical sweep records are unverified. No historical-to-revised performance gain or algorithm novelty is claimed.
+
