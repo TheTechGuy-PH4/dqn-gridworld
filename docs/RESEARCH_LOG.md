@@ -1,0 +1,72 @@
+# DQN GridWorld research development record
+
+Revision started: 2026-12-28 (America/Phoenix).
+Working title: Stochastic GridWorld Navigation with Deep Q-Learning.
+
+## Historical baseline
+
+The original project is preserved locally in archive/original-project/.
+Its 26 files match docs/original-artifacts-manifest.json. Historical evidence
+includes source code and 12 PNG sweep plots; checkpoints and raw run logs were
+not present in the supplied archive. No exact historical numerical result has
+been reconstructed from a plot. No revised training has occurred.
+
+## Initial audit evidence
+
+- PyTorch DQN; default 12 -> 64 -> 64 -> 4 network, 5,252 parameters.
+- Evaluation mutates the training environment without synchronizing the cached
+  training observation. Confirmed by an original-method diagnostic without training.
+- Standalone evaluation constructs a fresh untrained network and loads no weights.
+- Declared separate/deterministic evaluation controls are unused.
+- Config.seed does not seed the environment's hardcoded RandomState(0).
+- Evaluation and training share random streams; full configuration is not captured.
+- Full findings and metric explanations: docs/AUDIT_FINDINGS.md.
+
+## Revision ledger
+
+Every row below is planned, not implemented or experimentally validated.
+
+| ID | Planned change | Why it matters |
+|---|---|---|
+| R01 | Separate training and evaluation environments and random streams | Preserve valid replay transitions and independent assessment |
+| R02 | Validate environment semantics and complete typed configurations | Make the task and settings explicit |
+| R03 | Save/load checkpoints, logs, policies and resolved run metadata | Evaluate the trained agent and reproduce results |
+| R04 | Add goal, failure, timeout, reward and episode-length metrics | Explain navigation behavior directly |
+| R05 | Add random, tabular and matched exact-planning references | Establish whether DQN improves and how far it is from a known reference |
+| R06 | Freeze repeated-seed study and evaluation selection rules | Quantify training variation and reduce selection bias |
+| R07 | Correct parsing, plot paths, launch settings and documentation | Make the project usable and accurate |
+| R08 | Write the research paper and publish an audited repository | Communicate supported findings and limitations |
+
+## Required experiment records
+
+- Unique run ID; UTC timestamp; local date if used for narrative records.
+- Git commit; dirty status; hashes of relevant source and configuration files.
+- Environment layout, transition probabilities, reward rules, horizon/timeout
+  semantics, observation encoding, and training/evaluation initial states.
+- All training, replay, exploration, evaluation, and framework seeds.
+- Architecture, optimizer, loss, discount, exploration schedule, replay settings,
+  target-sync cadence, update ratio, training budget and checkpoint selection rule.
+- Package versions, Python, hardware, device, determinism settings and duration.
+- Raw episode outcomes and lengths, evaluation episode/scenario identifiers,
+  histories, checkpoints, learned policies, and failure/deviation notes.
+
+## Comparison rules
+
+- Keep historical plots separate from revised measurements.
+- Do not present an untrained network as a learned policy.
+- Do not equate average reward or training loss with goal-reaching probability.
+- Match task dynamics and declared objectives for comparisons.
+- Separate stochastic deployment-task results from deterministic diagnostics.
+- Use independent evaluation streams and predeclared selection/final assessment.
+- Repeated training seeds measure initialization/training variation, not
+  generalization to new grid layouts unless those layouts are actually tested.
+- Attribute effects to individual changes only through controlled comparisons.
+- Preserve failed runs and explain deviations instead of selectively omitting them.
+
+## Paper direction
+
+Study reliable and efficient navigation under stochastic movement using an audited
+DQN implementation and matched baselines. Determine the final claims from revised
+evidence. Preserve the white-background MotherLand Technologies IEEE conference
+format used for the LFP paper. Do not claim publication, optimality, robustness,
+or a performance improvement before supporting results exist.

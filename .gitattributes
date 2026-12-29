@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.pt binary
+*.pth binary
+*.npz binary
+*.zip binary
+# Preserve historical artifacts byte for byte when organized later.
+/artifacts/original/** -text
+/notebooks/original/** -text
