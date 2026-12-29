@@ -91,3 +91,44 @@ or a performance improvement before supporting results exist.
 - R01/R02/R04 are partially implemented at the core level. The old archived
   trainer remains unchanged; integration into a corrected DQN runner is pending.
 - No revised neural training or learned-policy assessment has occurred.
+
+## DQN agent and runner implementation — 2026-12-28
+
+- Desktop core verification passed all 19 tests. The environment audit verified
+  nine decision states, 36 state-action pairs, and transition-table SHA-256
+  5e326d30f2a636bd1e23a23ebb971192fbf6c214525b51a4e2fac45c2f4f0bd3.
+- Added the original 12 -> 64 -> 64 -> 4 PyTorch MLP architecture (5,252 parameters)
+  with plain DQN, Adam, squared TD error, uniform replay and a target network.
+- Development parity check matched the supplied original network's seeded
+  initialization and all one-hot outputs exactly under the development runtime.
+- Added separately seeded exploration/replay streams and scoped initialization.
+  Stream seeds are derived from the root seed and saved; historical random
+  trajectories are not reproduced by reusing the same numeric root seed.
+- Retained bootstrap at time-limit cutoffs; disabled it for genuine terminal
+  arrivals. Replay stores the arrival observation before an episode reset.
+- Integrated monitoring into the corrected runner with runtime checks that live
+  training state, cached observation, RNGs, replay cursor and online parameters
+  remain unchanged during assessment.
+- Added best-monitoring and final-step checkpoints, package/source/configuration
+  records, raw monitoring outcomes, episode logs, update losses and policy export.
+- Best checkpoint is selected by monitoring discounted reward, earliest tie;
+  this introduces selection absent from the original checkpoint-free workflow.
+- The standalone diagnostic evaluator now requires a saved checkpoint and
+  verifies the stored configuration. Exact interrupted-training resume is not
+  implemented, despite retaining optimizer state for auditing.
+- Explicit CPU default replaces automatic device selection; CUDA is an explicit
+  recorded override. Full-study device selection remains pending.
+- Development: all 35 tests passed on CPU; a 256-transition CLI smoke check
+  completed 224 optimizer updates and restored its saved monitoring assessment.
+- Development smoke scores are diagnostic only. Desktop runner tests and CUDA
+  smoke verification are pending at installation. No full revised DQN experiment,
+  final independent policy assessment or baseline comparison has occurred.
+
+## Desktop DQN runner verification — 2026-12-28
+
+- All 35 tests passed in the WSL PyTorch environment.
+- Source, scripts, and tests compiled successfully.
+- Tests verified checkpoint restoration, terminal versus timeout handling,
+  and isolation of training state and random streams during monitoring.
+- Desktop CUDA training smoke check remains pending.
+- No full revised training experiment or final policy assessment has occurred.
