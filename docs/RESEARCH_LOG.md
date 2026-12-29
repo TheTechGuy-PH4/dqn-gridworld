@@ -132,3 +132,14 @@ or a performance improvement before supporting results exist.
   and isolation of training state and random streams during monitoring.
 - Desktop CUDA training smoke check remains pending.
 - No full revised training experiment or final policy assessment has occurred.
+
+## CUDA smoke outcome — 20261229T042754Z-smoke-a8e453e9
+
+- Source commit: 6eab64a; working tree clean before execution.
+- CUDA training completed 256 transitions and 224 updates.
+- Network: 5,252 trainable parameters.
+- Selected checkpoint: training step 256.
+- Checkpoint restoration reproduced its monitoring assessment.
+- Saved source hashes match the current implementation.
+- This was a diagnostic smoke run, not a performance experiment.
+- Final independent policy assessment was not performed.

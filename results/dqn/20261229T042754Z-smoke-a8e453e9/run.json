@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "20261229T042754Z-smoke-a8e453e9",
+  "status": "completed",
+  "mode": "smoke",
+  "started_utc": "2026-12-29T04:27:54.390912+00:00",
+  "git_commit": "6eab64aaf2648a209b259dfd858eb64396fe73ef",
+  "git_status_before_run": "",
+  "source_sha256": {
+    "src/dqn_gridworld/__init__.py": "2a8c1b43f6d15a69819a5dece40cfb868053ca864437c3b07f91527f47d000c6",
+    "src/dqn_gridworld/agent.py": "0ae4c9161575412bb60c885500a2917bfcd59b268b157987fe5bb02766c0e1ff",
+    "src/dqn_gridworld/config.py": "f33451d03690ddd39e7f14228e358503760baf9e09f38fbf3888acced88824bd",
+    "src/dqn_gridworld/environment.py": "c191cbf64e70c648e6ae25872fcaccbbff521d5d4b31ce0f5fcc036e539b8e6b",
+    "src/dqn_gridworld/evaluate_checkpoint.py": "7dc635985c7e5b4a6bc359e3bc15313801a491ebb87552ce03b8a0bfc903153a",
+    "src/dqn_gridworld/evaluation.py": "be6adc282d76a22913a9cfa42a2b6d77f102b3511602fc13ed0695de7e611ea5",
+    "src/dqn_gridworld/replay.py": "e4544110d683bc9411127a386c63b41cf0871849ae177fce4aa3d4f1555f1fef",
+    "src/dqn_gridworld/train.py": "736271e3b88823b9dd47d585d1e19b2f33658fc24a24b0186415e1ad808db3a9"
+  },
+  "config_sha256": "5f7952936edc8dc3066d144c677c9e928e4e637d4bd64a0d1572c6828d06d748",
+  "training_seed": 7,
+  "stream_seeds": {
+    "environment": 1201125462,
+    "exploration": 3618983171,
+    "replay": 3831650445,
+    "initialization": 3842200183
+  },
+  "python": "3.12.3",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "numpy": "2.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "cuda_runtime": "12.6",
+  "deterministic_algorithms_requested": true,
+  "torch_num_threads": 1,
+  "checkpoint_selection": "maximum monitoring mean_discounted_return; earliest tie",
+  "bootstrap_at_time_limit": true,
+  "final_assessment_performed": false,
+  "diagnostic_only": true,
+  "requested_config_sha256": "f75574133951296f311a4ec31987bf1448e12ca25d5c03d03de93aaea5f0282c",
+  "trainable_parameters": 5252,
+  "selected_training_step": 256,
+  "updates": 224,
+  "completed_training_episodes": 16,
+  "unfinished_training_episode_steps": 9,
+  "monitoring_evaluations": 2,
+  "elapsed_seconds": 1.5713601109964657,
+  "completed_utc": "2026-12-29T04:27:56.182842+00:00",
+  "checkpoint_restoration_verified": true
+}

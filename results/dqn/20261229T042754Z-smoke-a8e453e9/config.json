@@ -1,0 +1,50 @@
+{
+  "grid": {
+    "rows": 3,
+    "cols": 4,
+    "step_cost": -0.04,
+    "terminal_pos_rew": [
+      0,
+      3
+    ],
+    "terminal_pos_pen": [
+      1,
+      3
+    ],
+    "wall_pos": [
+      1,
+      1
+    ],
+    "start_pos": [
+      2,
+      0
+    ],
+    "slip_probs": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "seed": 7,
+  "total_steps": 256,
+  "warmup_steps": 32,
+  "gamma": 0.99,
+  "lr": 0.0003,
+  "batch_size": 16,
+  "target_sync_every": 64,
+  "replay_capacity": 512,
+  "eval_every": 128,
+  "eval_episodes": 4,
+  "evaluation_seed_start": 100000,
+  "max_steps_per_episode": 50,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay_steps": 200,
+  "hidden_sizes": [
+    64,
+    64
+  ],
+  "device": "cuda",
+  "torch_num_threads": 1,
+  "deterministic": true
+}

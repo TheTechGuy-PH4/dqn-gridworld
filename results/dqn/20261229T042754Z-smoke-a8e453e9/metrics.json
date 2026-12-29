@@ -1,0 +1,18 @@
+{
+  "mode": "smoke",
+  "selected_training_step": 256,
+  "assessment_role": "monitoring_used_for_checkpoint_selection",
+  "summary": {
+    "episodes": 4,
+    "goal_arrival_rate": 0.5,
+    "negative_terminal_rate": 0.25,
+    "timeout_rate": 0.25,
+    "mean_episode_return": -0.8900000000000006,
+    "mean_discounted_return": -0.7578475903975064,
+    "mean_episode_steps_all_outcomes": 29.25,
+    "mean_steps_successful_episodes": 27.0,
+    "mean_blocked_moves_per_episode": 11.0
+  },
+  "final_assessment_performed": false,
+  "diagnostic_only": true
+}
