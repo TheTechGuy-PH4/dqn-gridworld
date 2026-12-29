@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Train (src/main.py)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/main.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Python: Evaluate (src/evaluate.py)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/evaluate.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dqn-gridworld"
+version = "0.1.0"
+description = "Audited stochastic GridWorld navigation with DQN, tabular Q-learning and known-model references"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "Phillip Hogan"}]
+dependencies = ["numpy==2.6.0", "torch>=2.14.1,<2.15", "matplotlib==3.11.2"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab>=4"]
+
+[project.scripts]
+dqn-gridworld-train = "dqn_gridworld.train:main"
+dqn-gridworld-tabular = "dqn_gridworld.tabular:main"
+dqn-gridworld-references = "dqn_gridworld.baselines:main"
+dqn-gridworld-report = "dqn_gridworld.publishing:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

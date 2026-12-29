@@ -1,0 +1,181 @@
+% MotherLand Technologies research edition; submission.tex suppresses branding.
+\RequirePackage[T1]{fontenc}
+\documentclass[conference,10pt,letterpaper]{IEEEtran}
+\usepackage{graphicx,amsmath,array,booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\IfFileExists{mltech-brand.tex}{\input{mltech-brand.tex}}{\input{paper/mltech-brand.tex}}
+\renewcommand{\MLPaperStatus}{RESEARCH MANUSCRIPT}
+\graphicspath{{figures/}{paper/figures/}}
+\hypersetup{pdftitle={Auditing Stochastic GridWorld Navigation: DQN and Tabular Q-Learning Across Five Seeds},pdfauthor={Phillip Hogan}}
+\title{Auditing Stochastic GridWorld Navigation:\\DQN and Tabular Q-Learning Across Five Seeds}
+\author{\IEEEauthorblockN{Phillip Hogan}
+\IEEEauthorblockA{MotherLand Technologies\\Independent research project\\Course origin: Reinforcement Learning in Robotics}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study converts a self-written reinforcement learning course assignment into a reproducible comparison of deep Q-learning and a tabular reference on a fixed stochastic GridWorld. An audit identified evaluation that changed the live training environment, a standalone evaluator that did not load trained weights, and incomplete experiment records. The revised pipeline preserves the original 5,252-parameter network while separating random streams and evaluation environments, persisting checkpoints, and registering a five-seed protocol before full revised training. Both learners receive 40,000 environment transitions per seed. On 5,000 reserved movement scenarios per selected policy, goal-arrival rates (mean $\pm$ sample standard deviation across seeds) are \mSD{97.792}{0.592}\% for DQN and \mSD{97.448}{0.519}\% for tabular Q-learning; no timeouts are observed. All selected policies had previously reached the goal in every one of 30 reused monitoring scenarios. Exact-model evaluation exposes differences in lower-row recovery actions and expected failure probability. The contribution is an auditable experimental workflow and a bounded case study, not a new algorithm or evidence of general deep-RL superiority.
+\end{abstract}
+\begin{IEEEkeywords}
+Deep Q-learning, tabular reinforcement learning, stochastic navigation, reproducibility, policy evaluation.
+\end{IEEEkeywords}
+
+% Declare wide floats early so IEEEtran can interleave them with the text.
+\begin{figure*}[t]
+\centering\includegraphics[width=0.98\textwidth]{selected-policy-groups.pdf}
+\caption{All four distinct selected stationary policies; every one of the ten runs belongs to a displayed group. S marks the fixed start. Gold arrows differ from the planning reference, purple arrows agree. The dark cell is blocked. Terminal rewards, coordinates and lower-row differences are explicit. Group A also represents the known-model planning policy.}
+\label{fig:policies}
+\end{figure*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Reserved final outcomes. Entries are mean $\pm$ sample standard deviation across five training seeds, not confidence intervals. Percentage standard deviations are percentage points.}
+\begin{tabular}{lrr}
+\toprule
+Navigation measure & DQN & Tabular Q-learning\\
+\midrule
+Goal arrivals (\%) & \mSD{97.792}{0.592} & \mSD{97.448}{0.519}\\
+Negative-terminal arrivals (\%) & \mSD{2.208}{0.592} & \mSD{2.552}{0.519}\\
+Timeouts (\%) & 0.000 & 0.000\\
+Collected reward per episode & \mSD{0.7385}{0.0067} & \mSD{0.7300}{0.0089}\\
+Discounted reward per episode & \mSD{0.6933}{0.0053} & \mSD{0.6859}{0.0078}\\
+Attempted moves, all outcomes & \mSD{6.433}{0.142} & \mSD{6.473}{0.038}\\
+Attempted moves, successful episodes & \mSD{6.427}{0.133} & \mSD{6.438}{0.064}\\
+Blocked moves per episode & \mSD{0.908}{0.064} & \mSD{1.000}{0.016}\\
+\bottomrule
+\end{tabular}
+\label{tab:aggregate}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Per-seed final goal arrivals and selected training steps. Early selection does not shorten the 40,000-transition training budget.}
+\begin{tabular}{rrrrr}
+\toprule
+Seed & DQN selected step & Tabular selected step & DQN final goal (\%) & Tabular final goal (\%)\\
+\midrule
+7 & 2000 & 1000 & 98.84 & 96.52\\
+21 & 2000 & 1000 & 97.48 & 97.68\\
+42 & 3000 & 1000 & 97.68 & 97.68\\
+84 & 2000 & 1000 & 97.48 & 97.68\\
+2026 & 2000 & 2000 & 97.48 & 97.68\\
+\bottomrule
+\end{tabular}
+\label{tab:seeds}
+\end{table*}
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{final-navigation-outcomes.pdf}
+\caption{Reserved final outcomes for every training seed. Colored markers identify individual policies; black diamonds and bars show means and sample standard deviations. The goal-rate axis is explicitly restricted to 95--100\% to show the small observed spread. Successful-route effort must be read alongside failure rates. Gray links connect matching training-seed labels, not identical training trajectories.}
+\label{fig:outcomes}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering\includegraphics[width=0.98\textwidth]{monitoring-learning-curves.pdf}
+\caption{Monitoring over the full training budget. Thin curves show individual seeds; thick curves show learner means. These are reused selection scenarios, not the reserved final set. Collected reward can change while the small monitoring set still records 100\% goal arrivals.}
+\label{fig:learning}
+\end{figure*}
+
+\MLSection{Introduction and project question}
+The project asks whether a learned agent can reach a rewarding grid cell reliably and with few unnecessary moves when an intended action may move it sideways instead. This is a small, fully observed decision problem. The distinction between a successful training script and valid evidence of navigation performance is central: an evaluation procedure must execute the trained policy, preserve the training process, and retain outcomes beyond a plotted average.
+
+Q-learning estimates action values from sampled transitions~\cite{watkins}. DQN uses a neural action-value approximation with experience replay and a target network~\cite{mnih}. A small finite environment also permits a tabular learner and a reference computed from the known transition model~\cite{sutton}. These references make implementation and evaluation errors easier to inspect than in an opaque benchmark.
+
+The original assignment already contained separate Python modules and six parameter-sweep plot families. The revision therefore audits and extends an existing implementation rather than replacing a notebook with unrelated software. Its contribution is the preserved historical record, corrected evaluation, registered repeated-seed comparison, and independently verifiable policy evidence. No architecture novelty, original-versus-revised percentage gain, or performance on physical robots is claimed. Tables~\ref{tab:aggregate}--\ref{tab:seeds} summarize outcomes; Fig.~\ref{fig:outcomes} shows every seed.
+
+\MLSection{Task, provenance, and original audit}
+\MLSubsection{Grid and reward semantics}
+The task is a $3\times4$ grid with one blocked cell at $(1,1)$, a $+1$ terminal at $(0,3)$, a $-1$ terminal at $(1,3)$, and start $(2,0)$. Coordinates use zero-based row indexing from top to bottom. Nine navigable nonterminal states require decisions. Figure~\ref{fig:policies} depicts the grid and selected policy groups. The observation is a 12-entry one-hot vector, including an unused wall-cell slot. Actions are up, right, down, and left.
+
+An intended action occurs with probability 0.8; relative-left and relative-right slips each occur with probability 0.1. Attempts outside the grid or into the wall leave the agent in place. Every nonterminal transition, including a blocked move, receives $-0.04$. Entering a terminal receives only its $+1$ or $-1$ reward. A five-move successful episode therefore returns $1-4(0.04)=0.84$. The 200-step episode cap is a truncation, not a negative-terminal event.
+
+\MLSubsection{Course origin and preserved evidence}
+Phillip Hogan confirmed that he wrote the original implementation for Reinforcement Learning in Robotics. The provided archive contains 26 files: 11 Python files, 12 PNG plots, a README, requirements, and editor configuration. All original bytes are preserved with SHA-256 records. No historical checkpoint, raw numerical sweep log, or assignment report was supplied. Original package versions and exact sweep invocations are unverified; timestamps alone are not treated as training provenance.
+
+\MLSubsection{Findings and corrections}
+The original training evaluator reset and stepped the live training environment while the loop retained its previous observation and episode counter. A subsequent action could therefore use an observation from one cell while stepping from another. A diagnostic reproduced that inconsistency without training. The standalone evaluator instead constructed a fresh network and loaded no trained weights, making its ``learned'' policy description unsupported.
+
+Declared separate/deterministic evaluation settings were unused. The environment fixed its own random seed to zero, and greedy action selection still consumed the global NumPy random stream. Logs were retained in memory and PNGs, while important unannotated configuration attributes could be omitted by dataclass serialization. The revision corrects these issues, validates settings, and records the changes. Their individual effects on performance were not isolated through ablations.
+
+\MLSection{Methods and registered protocol}
+\MLSubsection{DQN and tabular learning}
+DQN retains the original fully connected architecture: $12\rightarrow64\rightarrow64\rightarrow4$, ReLU hidden activations, and 5,252 trainable parameters. Adam uses learning rate 0.0003 and batches of 64. Replay capacity is 50,000; sampling is uniform with replacement. After 200 warmup transitions, one update occurs per environment step, for 39,800 updates. Target parameters synchronize every 200 steps. This is ordinary DQN, with neither Double-DQN target selection nor a dueling head.
+
+For a transition from cell $s$ using intended action $a$, the target is
+\begin{equation}
+y=r+\gamma(1-d)\max_{a'}Q_{\mathrm{target}}(s',a'),
+\end{equation}
+where $r$ is the observed move reward, $s'$ is the arrival cell, and $d$ denotes a genuine terminal arrival. Here $\gamma=0.99$ weights future reward. DQN minimizes squared disagreement between $Q(s,a)$ and this target. Time-limit cutoffs retain the next-state bootstrap, and the arrival observation is stored before resetting. This defines a stationary discounted-reward objective rather than a time-remaining finite-horizon state representation.
+
+The tabular learner stores float64 values in a $12\times4$ table, with 36 nonterminal decision-state action values. It starts at zero and updates directly after every move:
+\begin{equation}
+Q(s,a)\leftarrow Q(s,a)+\alpha\,[y-Q(s,a)],\qquad\alpha=0.1.
+\end{equation}
+Its target uses the current table's largest next-state value and the same terminal rule. The 40,000 online updates require no replay or target network. Constant step size and a finite experiment do not establish the asymptotic convergence conditions in~\cite{watkins}.
+
+\MLSubsection{Budgets, exploration, and devices}
+Each learner receives 40,000 environment transitions for each of seeds $\{7,21,42,84,2026\}$. Exploration decreases linearly from 1.0 to 0.05 over 30,000 transitions and remains at 0.05. The revised implementation owns separate environment, exploration, replay, and initialization streams as applicable; stream seeds are recorded. The environment changes from fixed-seed RandomState to explicitly seeded Generator/PCG64, so equal numeric root seeds do not reproduce historical trajectories.
+
+DQN runs on an NVIDIA GeForce RTX 4080 SUPER using float32 and requested deterministic algorithms; tabular learning uses CPU and float64. Python is 3.12.3, PyTorch 2.14.1+cu126, NumPy 2.6.0, and Matplotlib 3.11.2. Equal transition budgets do not imply equal compute, update counts, precision, or optimization. This comparison does not isolate neural approximation as its sole changed factor. Figure~\ref{fig:learning} shows monitoring across the full budget.
+
+\MLSubsection{Monitoring, selection, and final scenarios}
+The protocol was committed before full revised training, after archival inspection and pipeline smoke checks. This is internal registration, not external preregistration. All ten full runs execute sequentially, DQN then tabular for each seed. Every 1,000 steps, greedy monitoring uses 30 movement seeds, 100000--100029, in fresh environments. The selected checkpoint maximizes mean discounted monitoring reward; an exact tie retains the earliest checkpoint. All runs still train to 40,000 transitions.
+
+Final assessment uses the reserved movement seeds 900000--904999: 5,000 episodes for each of the ten selected policies under the original stochastic task and 200-step cap. Selection is unchanged after the audit or final outcomes. There are 50,000 policy-episode evaluations, but only 5,000 distinct movement seed IDs shared across policies. They are not 50,000 independent task draws.
+
+Before final simulation, each restored checkpoint's greedy action is verified at every decision state. Because observation identifies the cell and the policy is stationary, a validated action lookup reproduces its greedy choices. This makes assessment efficient without measuring neural forward-pass latency. Identical policies produce identical outcomes under the same movement scenarios.
+
+\MLSubsection{Known-model references and verification}
+Uniform random movement assigns probability $1/4$ to each intended action. Its expected outcomes are calculated directly from the model, not sampled episodes. Value iteration solves the stationary discounted planning reference to a value-change tolerance of $10^{-12}$. The measured Bellman residual is approximately $2.22\times10^{-13}$. Its reference policy is evaluated with the same 200-step cap for finite-episode measures; stationary discounted value is calculated separately.
+
+The planning reference has full model information unavailable to the learners. It is not an equal-budget trained competitor or an upper bound on goal-arrival probability alone. All ``exact-model'' expectations use float64 arithmetic, not symbolic exactness.
+
+The 62-test suite covers movement/reward semantics, slip direction, observation alignment, replay isolation, terminal/truncation targets, checkpoint restoration, study registration, and assessment integrity. Independent review checked 215 exported files, ten selected checkpoints, 12,000 monitoring episode records, and all 50,000 saved final outcomes. Reserved scenarios were not simulated during tool development. Source, configuration, checkpoint, and result hashes bind the assessment; repeated execution verifies completed reports without resimulating them.
+
+\MLSection{Results in navigation terms}
+\MLSubsection{What is measured}
+Goal-arrival rate is the fraction of episodes ending at $+1$; negative-terminal rate counts arrivals at $-1$; timeout rate counts neither terminal within 200 attempts. These rates sum to one. Collected reward combines terminal outcome and movement costs: 0.7385 reward is not a 73.85\% success rate. Discounted reward gives earlier outcomes more weight and is the selection objective.
+
+Route effort counts attempted moves, including slips and blocked moves. Successful-route effort conditions on success; all-outcome effort retains failures and timeouts. A blocked move is a simulator self-transition, not a physical collision. Training loss and tabular TD error measure value-estimation disagreement, not the percentage of successful navigation.
+
+
+
+\MLSubsection{Final outcomes and variation}
+DQN reaches the goal in 97.792\% of final episodes on average across seeds, versus 97.448\% for tabular learning (Table~\ref{tab:aggregate}). The descriptive difference is 0.344 percentage points. Both methods therefore reach the goal in about 98 out of 100 episodes on this grid. Remaining observed episodes enter the negative terminal; no timeout occurs in the assessed scenarios. This absence does not prove that every possible stochastic trajectory terminates within the cap.
+
+Successful episodes require about 6.43 attempted moves on average for both learners. This is a conditional mean over stochastic routes, not a deterministic six-move path or a physical travel distance. The small mean goal-rate difference does not establish general or statistically demonstrated DQN superiority. All seeds are shown in Table~\ref{tab:seeds} and Fig.~\ref{fig:outcomes}.
+
+
+
+
+
+\MLSubsection{Monitoring versus independent assessment}
+Every selected checkpoint reached the goal in all 30 monitoring episodes. Monitoring curves frequently remain at 100\% (Fig.~\ref{fig:learning}), yet final failure probabilities are nonzero. Finite monitoring scenarios reused for selection do not establish perfect reliability. The experiment does not separately identify the contributions of monitoring-sample variability and selection effects.
+
+
+
+\MLSubsection{Model expectations and recovery policies}
+Uniform random movement has an expected goal rate of 35.42\%, negative-terminal rate of 64.52\%, and timeout rate of about 0.06\%. The discounted planning reference has an expected goal rate of 98.63\%, negative-terminal rate of 1.37\%, and a negligible positive timeout probability under the cap. These are model expectations, not sampled results comparable without qualification to Table~\ref{tab:aggregate}.
+
+Exact-model evaluation of the selected learned policies gives mean goal probabilities of \mSD{97.58}{0.59}\% for DQN and \mSD{97.20}{0.48}\% for tabular learning. The difference from the sampled final means reflects finite movement scenarios; it is not a new change in the policies. The known model provides a separate check on their task-specific risk.
+
+The ten selected models produce four distinct action policies (Fig.~\ref{fig:policies}). They agree in seven states and differ at lower-row cells $(2,1)$ and $(2,3)$. These recovery choices affect outcomes after sideways movements. DQN seed 7 matches the computed planning policy in all nine states. Other policies can favor faster or different recovery moves while retaining perfect scores on the limited monitoring set. Policies sharing all nine actions also share final outcomes on the same movement seeds; they are not independent new policies simply because training seeds differ.
+
+
+
+\MLSection{Reproducibility, limitations, and conclusion}
+The repository separates original assignment artifacts from corrected software and revised results. It retains resolved configurations, private-stream seeds, raw episode outcomes, update histories, best and last checkpoints, policy exports, dependency inventories, source commits, and hashed study/assessment indices. Full-study registration uses commit \texttt{34ccde0}; assessed evidence and tools were committed as \texttt{600bc95}. The paper and figures are generated from saved reports without retraining or repeating reserved assessment.
+
+This is one small fixed environment with one start position. Five training seeds describe variation among learned policies; their sample standard deviations are not confidence intervals or evidence of unseen-layout generalization. The learners differ in replay, optimizer, precision, update count and device. Known-model planning uses extra information. No controlled ablation attributes changes to a single correction, and no historical raw evidence permits a defensible numerical improvement percentage against the original class plots. No physical robot, sensor processing, continuous control or real-time deployment is evaluated.
+
+Within that scope, both learners navigate reliably on the declared task. DQN shows a small descriptive mean advantage, while tabular learning remains competitive. The more consequential lesson is methodological: evaluation isolation, saved policy identity, repeated seeds, and independent scenario accounting distinguish apparently perfect monitoring from a verifiable record of nonzero failure risk.
+
+\MLUnnumberedSection{Authorship and availability}
+Phillip Hogan authored the original course code and this project. ChatGPT assisted with revised implementation, audit tooling, tests, documentation and manuscript drafting. Reported numerical results derive from saved WSL runs and were independently checked against their recorded artifacts. No external training dataset is required. This is an independent research manuscript, not a peer-reviewed publication or an IEEE-endorsed document. Repository documents describe reproducible inspection, isolated retraining and access to preserved artifacts.
+
+\begin{thebibliography}{3}
+\bibitem{watkins} C.~J.~C.~H. Watkins and P. Dayan, ``Q-learning,'' \emph{Machine Learning}, vol.~8, pp.~279--292, 1992, doi: \href{https://doi.org/10.1007/BF00992698}{10.1007/BF00992698}.
+\bibitem{mnih} V. Mnih \emph{et al.}, ``Human-level control through deep reinforcement learning,'' \emph{Nature}, vol.~518, pp.~529--533, 2015, doi: \href{https://doi.org/10.1038/nature14236}{10.1038/nature14236}.
+\bibitem{sutton} R.~S. Sutton and A.~G. Barto, \emph{Reinforcement Learning: An Introduction}, 2nd ed. Cambridge, MA, USA: MIT Press, 2018.
+\end{thebibliography}
+\end{document}

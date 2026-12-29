@@ -252,3 +252,38 @@ or a performance improvement before supporting results exist.
 - Confirmed 5,000 reserved episodes per selected policy.
 - No reserved scenarios were simulated during this verification.
 - Checkpoint selections remain unchanged following the model-based audit.
+
+## Final results and repository publication package — 2026-12-29
+
+- Reserved final assessment completed from source commit 600bc95.
+- Independently verified ten selected policies and 50,000 saved final episodes;
+  no assessment simulation was repeated during publication preparation.
+- Goal-arrival rate across five training seeds: DQN 97.792% +/- 0.592
+  percentage points; tabular Q-learning 97.448% +/- 0.519 percentage points.
+- Variation denotes sample standard deviation across training seeds.
+- The 0.344-percentage-point difference is descriptive; no significance or
+  broad superiority claim is made. Shared scenario seeds and repeated policies
+  do not constitute 50,000 independent task draws.
+- Added results reports, white-background figures, a results-exploration
+  notebook, software packaging, CI configuration, and reproduction guidance.
+- Prepared five-page MotherLand Technologies IEEE conference manuscripts,
+  with branded and unbranded layouts. These are research drafts, not accepted
+  or peer-reviewed IEEE publications.
+- Added an organizer for byte-identical copies of all 26 original artifacts.
+- Publication validation: 62 CPU tests passed; report evidence verified;
+  wheel built; notebook code syntax checked; isolated reproduction workspace
+  creation and ten-job dry run passed without training.
+- Frozen training configurations, source, checkpoints, assessment records,
+  and original archive remain unchanged.
+- Desktop package verification and GitHub CI remain pending at this entry.
+
+## Desktop publication-package verification — 2026-12-29
+
+- Installed all 46 publication files successfully.
+- Preserved and organized all 26 original course artifacts.
+- Editable package installation completed.
+- All 62 tests passed in the desktop WSL environment.
+- Verified ten selected policies and 50,000 saved assessment episodes.
+- Source, scripts, and tests compiled successfully.
+- No training or final-assessment simulation was repeated.
+- GitHub publication and CI verification remain pending.

@@ -1,0 +1,188 @@
+{
+  "files": [
+    {
+      "original_relative_path": ".vscode/launch.json",
+      "bytes": 509,
+      "sha256": "e36733261908a723df27c2586e78be14c331ee63dd1ee769cce8c24ff0ee5b89",
+      "organized_relative_path": "artifacts/original/editor/launch.json",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "README.md",
+      "bytes": 1759,
+      "sha256": "138a000cc1df2f2ce94e575dba93a4bbd54db8cae9074be53d6f3989c7253f42",
+      "organized_relative_path": "artifacts/original/README.md",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_batch_size.png",
+      "bytes": 67550,
+      "sha256": "c8c51160caf44e7ffb954442ca29750704d09e62b88f700c505614b550887bf2",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_batch_size.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_epsilon.png",
+      "bytes": 63812,
+      "sha256": "d977f540e341fca9b6e35148acb22d31d3c71a866d99be18fbe76b567d30831f",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_epsilon.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_gamma.png",
+      "bytes": 59077,
+      "sha256": "7882ae68bd3a7005d498ba61bfa4cf38fe39d8a271a92f3359e892a779fc2189",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_gamma.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_hidden_layers.png",
+      "bytes": 64638,
+      "sha256": "975fda710a281eefaf7206ae542f0be17dfd0de3ac44d83048e839dbbb23723e",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_hidden_layers.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_learning_rate.png",
+      "bytes": 59080,
+      "sha256": "52333e5209a69e41699de0219d5be72866e026b53682e4a18abb76b0870c1426",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_learning_rate.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/loss_curve_steps.png",
+      "bytes": 55461,
+      "sha256": "0d8846d48c7d670d23fcaebfc804d8040ed4601adba011e626baa607f5838dd3",
+      "organized_relative_path": "artifacts/original/plots/loss_curve_steps.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_batch_size.png",
+      "bytes": 45403,
+      "sha256": "cd6686bf1f3dca23acc7e766ad88e076697668bb73e0917fb3b10ad1502cfe3e",
+      "organized_relative_path": "artifacts/original/plots/return_curve_batch_size.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_epsilon.png",
+      "bytes": 100061,
+      "sha256": "6ffd56ee862f4c045f96fc5f7d14356b1acef92198c7a801977e17c0e330457f",
+      "organized_relative_path": "artifacts/original/plots/return_curve_epsilon.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_gamma.png",
+      "bytes": 113585,
+      "sha256": "ca4729d06d6223dc1569f181ad3bfb4fda1ed698bd1277221bf90e99adbd3062",
+      "organized_relative_path": "artifacts/original/plots/return_curve_gamma.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_hidden_layers.png",
+      "bytes": 89222,
+      "sha256": "9e223064d2d81e643ab866d5af5e2716025a2c7631c52588921fe025719dfd61",
+      "organized_relative_path": "artifacts/original/plots/return_curve_hidden_layers.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_learning_rate.png",
+      "bytes": 43513,
+      "sha256": "4408428cc29de4b8018223060dd3ebe46bf03c8408d775dc9680c42e9b4f9d40",
+      "organized_relative_path": "artifacts/original/plots/return_curve_learning_rate.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "plots/return_curve_steps.png",
+      "bytes": 94734,
+      "sha256": "73b6c85825d7587b587526f918562e12c7809a696ac947c204ef51d10111e072",
+      "organized_relative_path": "artifacts/original/plots/return_curve_steps.png",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "requirements.txt",
+      "bytes": 39,
+      "sha256": "dca59abb7fd84e3494328fc05af8c035bb27ed43769152b9d016efdf214f6ecd",
+      "organized_relative_path": "artifacts/original/requirements.txt",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "organized_relative_path": "artifacts/original/src/__init__.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/agent.py",
+      "bytes": 2385,
+      "sha256": "c207be09c11d3668b867341797c1ac8706a84252cfc816a761ab57ae14c34757",
+      "organized_relative_path": "artifacts/original/src/agent.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/config.py",
+      "bytes": 1037,
+      "sha256": "d9e09f54671a6eb5afcad30c21f795df341c8386a75e0a02a15d012c5929d3c9",
+      "organized_relative_path": "artifacts/original/src/config.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/evaluate.py",
+      "bytes": 1565,
+      "sha256": "eb5fe9c24c48d74be6811bd82401a05f0993cb5025d651ea02a5d866dafafb29",
+      "organized_relative_path": "artifacts/original/src/evaluate.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/gridworld.py",
+      "bytes": 4093,
+      "sha256": "ceb7b7b81e763a68896ecdc987834a041e9e0e1fea71419de97f7c54fd7edd05",
+      "organized_relative_path": "artifacts/original/src/gridworld.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/main.py",
+      "bytes": 992,
+      "sha256": "fd53a435c10925d81f5706d31e3a3798508fa2f5127e43cba242904d38753a6d",
+      "organized_relative_path": "artifacts/original/src/main.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/networks.py",
+      "bytes": 501,
+      "sha256": "8810969745e145bc83683e598684559ca4855f73cd8a66743b317d853c50e3bd",
+      "organized_relative_path": "artifacts/original/src/networks.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/replay_buffer.py",
+      "bytes": 1237,
+      "sha256": "387be2c7a2cdd150a4e0efcbd7af08f200f32b265608e0593feb27f005432ff9",
+      "organized_relative_path": "artifacts/original/src/replay_buffer.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/sweep.py",
+      "bytes": 3576,
+      "sha256": "35366180118e62a57e2ce824f4a4d3bb338c252aeaa0f4074463946226935dea",
+      "organized_relative_path": "artifacts/original/src/sweep.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/trainer.py",
+      "bytes": 2907,
+      "sha256": "2bdecb271921cef4c17f08b76f5eed9508cd36b84eed2d22a19cbc7d0e0e59aa",
+      "organized_relative_path": "artifacts/original/src/trainer.py",
+      "disposition": "byte-preserved original course artifact"
+    },
+    {
+      "original_relative_path": "src/utils.py",
+      "bytes": 2052,
+      "sha256": "8f8b8e5df49d9b69064b6a481acd5d4bc340d7ad70c6f1dbb0140b958d5fd34f",
+      "organized_relative_path": "artifacts/original/src/utils.py",
+      "disposition": "byte-preserved original course artifact"
+    }
+  ],
+  "original_file_count": 26,
+  "editor_mapping": "Original .vscode/launch.json is stored as editor/launch.json to avoid local-editor ignore rules."
+}

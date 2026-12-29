@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "input_fingerprint": "3d77c76ac3dade9cd4cf31ab480fa0614b462c27e8191e9cf50211cb2dfb9259",
+  "input_identity": {
+    "plan_sha256": "331c7a4d84f2f0333f70cd1732e32205b7e057f3adc201c421986bc3780dd6b4",
+    "registered_commit": "34ccde04c8055db091bd01cabab981a4d8380acc",
+    "training_index_sha256": "31f06542527ba7cf65a5fe26beb53b31191e665e2d67753d504eb01438d2db3c",
+    "assessment_settings": {
+      "seed_start": 900000,
+      "episodes": 5000,
+      "max_steps": 200,
+      "gamma": 0.99
+    },
+    "evaluation_files_sha256": {
+      "src/dqn_gridworld/study_audit.py": "481bf790b8bd0cc0fe6caf61818281a0066ec4b7f5b2a5ea6beb21adcb640464",
+      "src/dqn_gridworld/final_assessment.py": "a4576c21d26d5c6d501d4e7aab77d7d23535e0a215ef5df9dc4712b25564f207",
+      "scripts/audit_completed_study.py": "0f9daaa1d4cca8d7ca15bda375e8e5cc55aa62275f82d52a4d8afeb68b0798c8",
+      "scripts/run_final_assessment.py": "e5de83942d906d612fe40206f46e3676cca7bbef8bc2d7bdb1123513507a971a",
+      "docs/FINAL_ASSESSMENT_PROTOCOL.md": "15dbc6fc0ab045a0e7a537119de506a092bab9fe08eb45fdf1fb09e2bf8b0e23"
+    },
+    "selected_checkpoints": {
+      "dqn-seed-7": "0e2e62e0c7f24ea58141e23bcd2c2e0464c7b3e3c6ae9e671e2f7a9a73b2d20c",
+      "tabular-seed-7": "b85a28514750376193bcd29c54b1ac358d6be2b10376bc8277fcd994b9d66898",
+      "dqn-seed-21": "fda51402d4bf01a1d31d18f578ef5529995e1f6553622a8ea56013e64f633618",
+      "tabular-seed-21": "910339853ea90ee14b73a2d46f1505f6cbaf030e627ed490256fe3e30771b462",
+      "dqn-seed-42": "3809c502d2a824c2fe837f783bfe01ea1a9a944486183fac4a2faf30d9663a3a",
+      "tabular-seed-42": "842d6abc8669f432e3f430d1fc1b8dab5ae8d2ac3807c412ac3ee8a519eb8c0a",
+      "dqn-seed-84": "a089d666845b9c987e309cd18eeda838cf05b4be3bf9d50bc39dda47a5a0236a",
+      "tabular-seed-84": "b59d37c87a0b863f7a6ef426a0a18963e58247f29afb2617b7199155994a2f14",
+      "dqn-seed-2026": "f412339c8001c8cab9bba9a373f53a22d0cf8fff13ea4bec26b64c1c5b6b5fb0",
+      "tabular-seed-2026": "79ca53d03527657682a9bf674450e6973a2a1024c3e17ce076adada614b68953"
+    }
+  },
+  "started_utc": "2026-12-29T07:17:55.853541+00:00",
+  "models": [
+    {
+      "key": "dqn-seed-7",
+      "file": "dqn-seed-7.json",
+      "sha256": "aed70d411bebcceff93925a445c9b3ef09fbc9613e6a3ec0f08a03c5686f07db",
+      "checkpoint_sha256": "0e2e62e0c7f24ea58141e23bcd2c2e0464c7b3e3c6ae9e671e2f7a9a73b2d20c"
+    },
+    {
+      "key": "tabular-seed-7",
+      "file": "tabular-seed-7.json",
+      "sha256": "f489250bdf3dd6caa823acfcfda4c39082c1e3850fd12193e35ad2cdee51d7e3",
+      "checkpoint_sha256": "b85a28514750376193bcd29c54b1ac358d6be2b10376bc8277fcd994b9d66898"
+    },
+    {
+      "key": "dqn-seed-21",
+      "file": "dqn-seed-21.json",
+      "sha256": "f3792ee151874fba0b038d99836b10d1b34f5d774f631ec771786950f28f48d8",
+      "checkpoint_sha256": "fda51402d4bf01a1d31d18f578ef5529995e1f6553622a8ea56013e64f633618"
+    },
+    {
+      "key": "tabular-seed-21",
+      "file": "tabular-seed-21.json",
+      "sha256": "db9cb6fb54f697c2fe69f0a1aab062ab119d96d5c0bf6a33935b253979517669",
+      "checkpoint_sha256": "910339853ea90ee14b73a2d46f1505f6cbaf030e627ed490256fe3e30771b462"
+    },
+    {
+      "key": "dqn-seed-42",
+      "file": "dqn-seed-42.json",
+      "sha256": "16b2bc6a853da7dbd73140db022a0c25683157dc77444493dc2e622a3a574ac2",
+      "checkpoint_sha256": "3809c502d2a824c2fe837f783bfe01ea1a9a944486183fac4a2faf30d9663a3a"
+    },
+    {
+      "key": "tabular-seed-42",
+      "file": "tabular-seed-42.json",
+      "sha256": "7f1e5b6c4e70f11931a61b3173b9d6aa95eb5d05d1d401fe7a346f7b101d8a51",
+      "checkpoint_sha256": "842d6abc8669f432e3f430d1fc1b8dab5ae8d2ac3807c412ac3ee8a519eb8c0a"
+    },
+    {
+      "key": "dqn-seed-84",
+      "file": "dqn-seed-84.json",
+      "sha256": "3b72be6fca5a65e7592fe6834f6523423ea3d0249b7179e96f9e42193b522bba",
+      "checkpoint_sha256": "a089d666845b9c987e309cd18eeda838cf05b4be3bf9d50bc39dda47a5a0236a"
+    },
+    {
+      "key": "tabular-seed-84",
+      "file": "tabular-seed-84.json",
+      "sha256": "ec2eb51e282396aa601710650d8796fc5d027c7078a6e9f509824cb8d335df25",
+      "checkpoint_sha256": "b59d37c87a0b863f7a6ef426a0a18963e58247f29afb2617b7199155994a2f14"
+    },
+    {
+      "key": "dqn-seed-2026",
+      "file": "dqn-seed-2026.json",
+      "sha256": "e1271482ddc4cd87f7236759c93369bd61daceeba5e42dc091f786d0e9f2a0b9",
+      "checkpoint_sha256": "f412339c8001c8cab9bba9a373f53a22d0cf8fff13ea4bec26b64c1c5b6b5fb0"
+    },
+    {
+      "key": "tabular-seed-2026",
+      "file": "tabular-seed-2026.json",
+      "sha256": "39c2c71389ee22f48127957332dda08428d5d9cc418676ac949016e78377a180",
+      "checkpoint_sha256": "79ca53d03527657682a9bf674450e6973a2a1024c3e17ce076adada614b68953"
+    }
+  ],
+  "interruptions": [],
+  "reserved_final_assessment_performed": true,
+  "completed_utc": "2026-12-29T07:17:59.029210+00:00",
+  "summary_sha256": "a07fa007601bfa3de7f86ecc4a3f5a2e5535c25b218b1e4d74edd93d2d85964f"
+}

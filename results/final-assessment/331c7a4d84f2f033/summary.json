@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "input_fingerprint": "3d77c76ac3dade9cd4cf31ab480fa0614b462c27e8191e9cf50211cb2dfb9259",
+  "assessment_role": "reserved_final_selected_policy",
+  "reserved_final_assessment_performed": true,
+  "selected_policy_count": 10,
+  "episodes_per_policy": 5000,
+  "movement_seeds_shared_across_policies": true,
+  "sampled_final_aggregates": {
+    "dqn": {
+      "goal_arrival_rate": {
+        "mean": 0.9779199999999999,
+        "sample_sd": 0.005922161767462935,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "negative_terminal_rate": {
+        "mean": 0.02208,
+        "sample_sd": 0.00592216176746296,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "timeout_rate": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_return": {
+        "mean": 0.7385151999999999,
+        "sample_sd": 0.006733304924032478,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_discounted_return": {
+        "mean": 0.693314189539489,
+        "sample_sd": 0.005303039203226209,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_steps_all_outcomes": {
+        "mean": 6.43312,
+        "sample_sd": 0.14199673235676916,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_steps_successful_episodes": {
+        "mean": 6.4273063762529175,
+        "sample_sd": 0.13330146894006156,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_blocked_moves_per_episode": {
+        "mean": 0.90816,
+        "sample_sd": 0.06353965690810746,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      }
+    },
+    "tabular": {
+      "goal_arrival_rate": {
+        "mean": 0.97448,
+        "sample_sd": 0.005187677707799536,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "negative_terminal_rate": {
+        "mean": 0.025519999999999998,
+        "sample_sd": 0.005187677707799512,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "timeout_rate": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_return": {
+        "mean": 0.73004,
+        "sample_sd": 0.008854829190899135,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_discounted_return": {
+        "mean": 0.6858898203167019,
+        "sample_sd": 0.007811485048490771,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_steps_all_outcomes": {
+        "mean": 6.473000000000001,
+        "sample_sd": 0.038013155617496415,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_steps_successful_episodes": {
+        "mean": 6.437703702270632,
+        "sample_sd": 0.06421375476796679,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_blocked_moves_per_episode": {
+        "mean": 1.00004,
+        "sample_sd": 0.01601024671889852,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      }
+    }
+  },
+  "exact_model_aggregates": {
+    "dqn": {
+      "goal_arrival_rate": {
+        "mean": 0.975759471189483,
+        "sample_sd": 0.0059213604163487225,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "negative_terminal_rate": {
+        "mean": 0.024240528756914848,
+        "sample_sd": 0.005921360397851697,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "timeout_rate": {
+        "mean": 5.3602521590340834e-11,
+        "sample_sd": 1.1985888204140223e-10,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_return": {
+        "mean": 0.7333639050286846,
+        "sample_sd": 0.00676462604874843,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_discounted_return": {
+        "mean": 0.6882182471815776,
+        "sample_sd": 0.0053880502953149246,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_steps_all_outcomes": {
+        "mean": 6.453875935043477,
+        "sample_sd": 0.13946962764405507,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_steps_successful_episodes": {
+        "mean": 6.451097148795673,
+        "sample_sd": 0.13058741452073547,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_blocked_moves_per_episode": {
+        "mean": 0.914237479008707,
+        "sample_sd": 0.05714626050616788,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      }
+    },
+    "tabular": {
+      "goal_arrival_rate": {
+        "mean": 0.9719600877515668,
+        "sample_sd": 0.004840464989533327,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "negative_terminal_rate": {
+        "mean": 0.02803991203145787,
+        "sample_sd": 0.0048404651036556105,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "timeout_rate": {
+        "mean": 2.1697556967360164e-10,
+        "sample_sd": 1.1412228696009606e-10,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_return": {
+        "mean": 0.7246617621456618,
+        "sample_sd": 0.008580007952806674,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_discounted_return": {
+        "mean": 0.6805607753740422,
+        "sample_sd": 0.007450825622773837,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_episode_steps_all_outcomes": {
+        "mean": 6.481460339144197,
+        "sample_sd": 0.027523053395434278,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_steps_successful_episodes": {
+        "mean": 6.455586405853149,
+        "sample_sd": 0.06155465790323659,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      },
+      "mean_blocked_moves_per_episode": {
+        "mean": 0.9949052917915976,
+        "sample_sd": 0.007669583741489417,
+        "defined_seeds": 5,
+        "total_seeds": 5
+      }
+    }
+  },
+  "variation_definition": "sample standard deviation across training seeds; not a confidence interval",
+  "models": [
+    {
+      "key": "dqn-seed-7",
+      "family": "dqn",
+      "seed": 7,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9884,
+        "negative_terminal_rate": 0.0116,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7504559999999999,
+        "mean_discounted_return": 0.7026563543831205,
+        "mean_episode_steps_all_outcomes": 6.6586,
+        "mean_steps_successful_episodes": 6.645285309591259,
+        "mean_blocked_moves_per_episode": 0.9374
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9863013698630141,
+        "negative_terminal_rate": 0.01369863013698631,
+        "timeout_rate": 1.1119380166712595e-68,
+        "mean_episode_return": 0.7453082191780823,
+        "mean_discounted_return": 0.6976394798626946,
+        "mean_episode_steps_all_outcomes": 6.68236301369863,
+        "mean_steps_successful_episodes": 6.667142313546423,
+        "mean_blocked_moves_per_episode": 0.9494863013698629
+      },
+      "stationary_value_gap_raw": 0.0
+    },
+    {
+      "key": "tabular-seed-7",
+      "family": "tabular",
+      "seed": 7,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9652,
+        "negative_terminal_rate": 0.0348,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7142,
+        "mean_discounted_return": 0.671916211057783,
+        "mean_episode_steps_all_outcomes": 6.405,
+        "mean_steps_successful_episodes": 6.322834645669292,
+        "mean_blocked_moves_per_episode": 0.9714
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9633012007441235,
+        "negative_terminal_rate": 0.036698799243049474,
+        "timeout_rate": 1.2827416561191575e-11,
+        "mean_episode_return": 0.7093133773216902,
+        "mean_discounted_return": 0.6672323333092266,
+        "mean_episode_steps_all_outcomes": 6.43222560447176,
+        "mean_steps_successful_episodes": 6.3454740863304435,
+        "mean_blocked_moves_per_episode": 0.9811855233075195
+      },
+      "stationary_value_gap_raw": 0.030407146555612274
+    },
+    {
+      "key": "dqn-seed-21",
+      "family": "dqn",
+      "seed": 21,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9748,
+        "negative_terminal_rate": 0.0252,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7360399999999999,
+        "mean_discounted_return": 0.6915104568942974,
+        "mean_episode_steps_all_outcomes": 6.339,
+        "mean_steps_successful_episodes": 6.34160853508412,
+        "mean_blocked_moves_per_episode": 0.8654
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9727903921936577,
+        "negative_terminal_rate": 0.02720960780634266,
+        "timeout_rate": 1.0978650290060843e-62,
+        "mean_episode_return": 0.731004149204562,
+        "mean_discounted_return": 0.6865196233849825,
+        "mean_episode_steps_all_outcomes": 6.364415879568817,
+        "mean_steps_successful_episodes": 6.368409648232706,
+        "mean_blocked_moves_per_episode": 0.8744552865870184
+      },
+      "stationary_value_gap_raw": 0.011119856477712076
+    },
+    {
+      "key": "tabular-seed-21",
+      "family": "tabular",
+      "seed": 21,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9768,
+        "negative_terminal_rate": 0.0232,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7339999999999999,
+        "mean_discounted_return": 0.6893832226314316,
+        "mean_episode_steps_all_outcomes": 6.49,
+        "mean_steps_successful_episodes": 6.466420966420967,
+        "mean_blocked_moves_per_episode": 1.0072
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9741248095034278,
+        "negative_terminal_rate": 0.025875190228559962,
+        "timeout_rate": 2.680126079517042e-10,
+        "mean_episode_return": 0.7284988583516547,
+        "mean_discounted_return": 0.6838928858902461,
+        "mean_episode_steps_all_outcomes": 6.493769022812307,
+        "mean_steps_successful_episodes": 6.483114485733825,
+        "mean_blocked_moves_per_episode": 0.998335233912617
+      },
+      "stationary_value_gap_raw": 0.01374659396082123
+    },
+    {
+      "key": "dqn-seed-42",
+      "family": "dqn",
+      "seed": 42,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9768,
+        "negative_terminal_rate": 0.0232,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7339999999999999,
+        "mean_discounted_return": 0.6893832226314316,
+        "mean_episode_steps_all_outcomes": 6.49,
+        "mean_steps_successful_episodes": 6.466420966420967,
+        "mean_blocked_moves_per_episode": 1.0072
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9741248095034278,
+        "negative_terminal_rate": 0.025875190228559962,
+        "timeout_rate": 2.680126079517042e-10,
+        "mean_episode_return": 0.7284988583516547,
+        "mean_discounted_return": 0.6838928858902461,
+        "mean_episode_steps_all_outcomes": 6.493769022812307,
+        "mean_steps_successful_episodes": 6.483114485733825,
+        "mean_blocked_moves_per_episode": 0.998335233912617
+      },
+      "stationary_value_gap_raw": 0.01374659396082123
+    },
+    {
+      "key": "tabular-seed-42",
+      "family": "tabular",
+      "seed": 42,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9768,
+        "negative_terminal_rate": 0.0232,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7339999999999999,
+        "mean_discounted_return": 0.6893832226314316,
+        "mean_episode_steps_all_outcomes": 6.49,
+        "mean_steps_successful_episodes": 6.466420966420967,
+        "mean_blocked_moves_per_episode": 1.0072
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9741248095034278,
+        "negative_terminal_rate": 0.025875190228559962,
+        "timeout_rate": 2.680126079517042e-10,
+        "mean_episode_return": 0.7284988583516547,
+        "mean_discounted_return": 0.6838928858902461,
+        "mean_episode_steps_all_outcomes": 6.493769022812307,
+        "mean_steps_successful_episodes": 6.483114485733825,
+        "mean_blocked_moves_per_episode": 0.998335233912617
+      },
+      "stationary_value_gap_raw": 0.01374659396082123
+    },
+    {
+      "key": "dqn-seed-84",
+      "family": "dqn",
+      "seed": 84,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9748,
+        "negative_terminal_rate": 0.0252,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7360399999999999,
+        "mean_discounted_return": 0.6915104568942974,
+        "mean_episode_steps_all_outcomes": 6.339,
+        "mean_steps_successful_episodes": 6.34160853508412,
+        "mean_blocked_moves_per_episode": 0.8654
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9727903921936577,
+        "negative_terminal_rate": 0.02720960780634266,
+        "timeout_rate": 1.0978650290060843e-62,
+        "mean_episode_return": 0.731004149204562,
+        "mean_discounted_return": 0.6865196233849825,
+        "mean_episode_steps_all_outcomes": 6.364415879568817,
+        "mean_steps_successful_episodes": 6.368409648232706,
+        "mean_blocked_moves_per_episode": 0.8744552865870184
+      },
+      "stationary_value_gap_raw": 0.011119856477712076
+    },
+    {
+      "key": "tabular-seed-84",
+      "family": "tabular",
+      "seed": 84,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9768,
+        "negative_terminal_rate": 0.0232,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7339999999999999,
+        "mean_discounted_return": 0.6893832226314316,
+        "mean_episode_steps_all_outcomes": 6.49,
+        "mean_steps_successful_episodes": 6.466420966420967,
+        "mean_blocked_moves_per_episode": 1.0072
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9741248095034278,
+        "negative_terminal_rate": 0.025875190228559962,
+        "timeout_rate": 2.680126079517042e-10,
+        "mean_episode_return": 0.7284988583516547,
+        "mean_discounted_return": 0.6838928858902461,
+        "mean_episode_steps_all_outcomes": 6.493769022812307,
+        "mean_steps_successful_episodes": 6.483114485733825,
+        "mean_blocked_moves_per_episode": 0.998335233912617
+      },
+      "stationary_value_gap_raw": 0.01374659396082123
+    },
+    {
+      "key": "dqn-seed-2026",
+      "family": "dqn",
+      "seed": 2026,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9748,
+        "negative_terminal_rate": 0.0252,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7360399999999999,
+        "mean_discounted_return": 0.6915104568942974,
+        "mean_episode_steps_all_outcomes": 6.339,
+        "mean_steps_successful_episodes": 6.34160853508412,
+        "mean_blocked_moves_per_episode": 0.8654
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9727903921936577,
+        "negative_terminal_rate": 0.02720960780634266,
+        "timeout_rate": 1.0978650290060843e-62,
+        "mean_episode_return": 0.731004149204562,
+        "mean_discounted_return": 0.6865196233849825,
+        "mean_episode_steps_all_outcomes": 6.364415879568817,
+        "mean_steps_successful_episodes": 6.368409648232706,
+        "mean_blocked_moves_per_episode": 0.8744552865870184
+      },
+      "stationary_value_gap_raw": 0.011119856477712076
+    },
+    {
+      "key": "tabular-seed-2026",
+      "family": "tabular",
+      "seed": 2026,
+      "sampled_final_summary": {
+        "episodes": 5000,
+        "goal_arrival_rate": 0.9768,
+        "negative_terminal_rate": 0.0232,
+        "timeout_rate": 0.0,
+        "mean_episode_return": 0.7339999999999999,
+        "mean_discounted_return": 0.6893832226314316,
+        "mean_episode_steps_all_outcomes": 6.49,
+        "mean_steps_successful_episodes": 6.466420966420967,
+        "mean_blocked_moves_per_episode": 1.0072
+      },
+      "exact_model_summary": {
+        "goal_arrival_rate": 0.9741248095034278,
+        "negative_terminal_rate": 0.025875190228559962,
+        "timeout_rate": 2.680126079517042e-10,
+        "mean_episode_return": 0.7284988583516547,
+        "mean_discounted_return": 0.6838928858902461,
+        "mean_episode_steps_all_outcomes": 6.493769022812307,
+        "mean_steps_successful_episodes": 6.483114485733825,
+        "mean_blocked_moves_per_episode": 0.998335233912617
+      },
+      "stationary_value_gap_raw": 0.01374659396082123
+    }
+  ]
+}

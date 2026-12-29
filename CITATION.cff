@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and its bundled independent research manuscript when using this study."
+type: software
+title: "Stochastic GridWorld Navigation with Deep Q-Learning"
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 0.1.0
+date-released: 2026-12-29
+abstract: "Audited five-seed DQN and tabular Q-learning comparison with registered policy selection, reserved movement scenarios and exact-model policy evaluation."
+repository-code: "https://github.com/TheTechGuy-PH4/dqn-gridworld"
+keywords:
+  - reinforcement-learning
+  - deep-q-learning
+  - gridworld
+  - reproducibility
