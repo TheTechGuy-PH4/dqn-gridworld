@@ -1,0 +1,69 @@
+{
+  "transition_table_sha256": "5e326d30f2a636bd1e23a23ebb971192fbf6c214525b51a4e2fac45c2f4f0bd3",
+  "uniform_random": {
+    "calculation": "exact-model expectation using float64; no sampled episodes",
+    "sampled_episodes": 0,
+    "start_pos": [
+      2,
+      0
+    ],
+    "gamma": 0.99,
+    "max_steps": 200,
+    "summary": {
+      "goal_arrival_rate": 0.3542085023956804,
+      "negative_terminal_rate": 0.6452244571173622,
+      "timeout_rate": 0.0005670404869573153,
+      "mean_episode_return": -1.546641489554489,
+      "mean_discounted_return": -1.2260429597747016,
+      "mean_episode_steps_all_outcomes": 32.39007133033319,
+      "mean_steps_successful_episodes": 34.58876040535423,
+      "mean_blocked_moves_per_episode": 14.879284574287666
+    },
+    "stationary_discounted_value_from_start": -1.2261177560219279,
+    "stationary_discounted_values": [
+      -0.9461780682943463,
+      -0.6251214383717721,
+      -0.1677060786864414,
+      -1.1438479535015404,
+      -0.773661689755691,
+      -1.2261177560219279,
+      -1.196311508280575,
+      -1.0532249174394475,
+      -1.0706399347846798
+    ]
+  },
+  "discounted_planning_reference": {
+    "calculation": "exact-model expectation using float64; no sampled episodes",
+    "sampled_episodes": 0,
+    "start_pos": [
+      2,
+      0
+    ],
+    "gamma": 0.99,
+    "max_steps": 200,
+    "summary": {
+      "goal_arrival_rate": 0.9863013698630141,
+      "negative_terminal_rate": 0.01369863013698631,
+      "timeout_rate": 1.1119380166712595e-68,
+      "mean_episode_return": 0.7453082191780823,
+      "mean_discounted_return": 0.6976394798626946,
+      "mean_episode_steps_all_outcomes": 6.68236301369863,
+      "mean_steps_successful_episodes": 6.667142313546423,
+      "mean_blocked_moves_per_episode": 0.9494863013698629
+    },
+    "stationary_discounted_value_from_start": 0.6976394798626945,
+    "stationary_discounted_values": [
+      0.8244298526468418,
+      0.8928637442000736,
+      0.9546423268288625,
+      0.764274866952991,
+      0.6882094593212644,
+      0.6976394798626945,
+      0.6390654215102919,
+      0.6061337346209011,
+      0.3818622839286945
+    ]
+  },
+  "final_assessment_performed": false,
+  "interpretation": "Known-model expectations; not learned-model measurements or sampled episode results."
+}

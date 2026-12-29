@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "family": "references",
+  "run_id": "20261229T050302Z-exact-model-e79feb0d",
+  "mode": "exact-model",
+  "status": "completed",
+  "started_utc": "2026-12-29T05:03:02.298025+00:00",
+  "git_commit": "dd99fe105ff272002449faeaf2cb6913a74c4aa7",
+  "git_status_before_run": "",
+  "config_sha256": "7502e204e5dce6d9d142c668571cec04d1e287603da1f811327d2f7f8d8a81d4",
+  "source_sha256": {
+    "src/dqn_gridworld/__init__.py": "2a8c1b43f6d15a69819a5dece40cfb868053ca864437c3b07f91527f47d000c6",
+    "src/dqn_gridworld/agent.py": "0ae4c9161575412bb60c885500a2917bfcd59b268b157987fe5bb02766c0e1ff",
+    "src/dqn_gridworld/baselines.py": "8d51320ba435da7a084cc4e42db1165c54992a3e2ee54297ea2117962700a261",
+    "src/dqn_gridworld/config.py": "f33451d03690ddd39e7f14228e358503760baf9e09f38fbf3888acced88824bd",
+    "src/dqn_gridworld/environment.py": "c191cbf64e70c648e6ae25872fcaccbbff521d5d4b31ce0f5fcc036e539b8e6b",
+    "src/dqn_gridworld/evaluate_checkpoint.py": "7dc635985c7e5b4a6bc359e3bc15313801a491ebb87552ce03b8a0bfc903153a",
+    "src/dqn_gridworld/evaluation.py": "be6adc282d76a22913a9cfa42a2b6d77f102b3511602fc13ed0695de7e611ea5",
+    "src/dqn_gridworld/planning.py": "80850d64da6603f42f80897626268ad75478a9395d2dd92cc999dabbcc2d19eb",
+    "src/dqn_gridworld/records.py": "724152c5a5aa6ea54d377878ddd42bb7b4b6e86ca48e505c6967e0d481de351b",
+    "src/dqn_gridworld/replay.py": "e4544110d683bc9411127a386c63b41cf0871849ae177fce4aa3d4f1555f1fef",
+    "src/dqn_gridworld/tabular.py": "9aeca510ef9a1dd49c63499fa3f87136b8115bcd35c3bd9169c5e68026d55b8b",
+    "src/dqn_gridworld/train.py": "736271e3b88823b9dd47d585d1e19b2f33658fc24a24b0186415e1ad808db3a9"
+  },
+  "python": "3.12.3",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.6.0",
+    "torch": "2.14.1+cu126",
+    "matplotlib": "3.11.2"
+  },
+  "device": "cpu",
+  "final_assessment_performed": false,
+  "elapsed_seconds": 0.022010005995980464,
+  "completed_utc": "2026-12-29T05:03:02.685534+00:00",
+  "transition_table_sha256": "5e326d30f2a636bd1e23a23ebb971192fbf6c214525b51a4e2fac45c2f4f0bd3",
+  "planning_bellman_residual": 2.2160051571518125e-13,
+  "planning_value_error_bound": 2.2160051571518105e-11,
+  "model_training_performed": false,
+  "learned_policy_performance_evaluated": false,
+  "sampled_episodes": 0
+}

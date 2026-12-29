@@ -1,0 +1,17 @@
+{
+  "development_tests_passed": 55,
+  "test_device": "cpu",
+  "actual_full_training_jobs_executed": 0,
+  "reserved_final_assessment_performed": false,
+  "orchestration_tests_use_explicit_fixtures": true,
+  "checks": [
+    "frozen source/config guard",
+    "committed plan guard",
+    "smoke exclusion",
+    "failed and duplicate matching run rejection",
+    "indexed resume and artifact identity",
+    "unregistered full-run rejection",
+    "completed-entry preservation on resume interruption"
+  ],
+  "study_source_sha256": "ebe71a72a7845b5b592025fd9e8e4c8aaa4f6d989589f80ce2f339cc575d0b9f"
+}

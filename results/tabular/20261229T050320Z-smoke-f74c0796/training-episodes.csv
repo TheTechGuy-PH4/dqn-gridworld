@@ -1,0 +1,15 @@
+end_step,steps,episode_return,outcome
+11,11,-1.4,negative_terminal
+21,10,-1.3599999999999999,negative_terminal
+34,13,0.52,goal
+54,20,0.23999999999999988,goal
+83,29,-0.12000000000000033,goal
+133,50,-2.000000000000001,timeout
+155,22,0.1599999999999998,goal
+161,6,0.8,goal
+172,11,-1.4,negative_terminal
+189,17,0.36,goal
+201,12,-1.44,negative_terminal
+208,7,0.76,goal
+217,9,-1.32,negative_terminal
+222,5,0.84,goal

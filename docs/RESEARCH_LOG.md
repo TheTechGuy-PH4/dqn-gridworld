@@ -175,3 +175,45 @@ or a performance improvement before supporting results exist.
   checkpoint restoration, and evaluation isolation.
 - Standalone reference calculation and tabular smoke execution remain pending.
 - No full comparative training or final policy assessment has occurred.
+
+## Reference outcomes and five-seed study preparation — 2026-12-28
+
+- Source commit dd99fe1 produced model-reference run
+  20261229T050302Z-exact-model-e79feb0d and tabular smoke run
+  20261229T050320Z-smoke-f74c0796. No full comparative runs were performed.
+- Known-model expectations under the 200-step cap: uniform random goal arrivals
+  35.42%, negative terminal 64.52%, timeout approximately 0.06%, mean reward
+  -1.5466; discounted planning policy goal arrivals 98.63%, negative terminal
+  1.37%, timeout approximately zero, mean reward 0.7453. These use zero sampled
+  episodes and are not learned-policy final measurements.
+- Tabular smoke completed 256 transitions/updates and restored the checkpoint
+  selected at step 256. Its four-episode scores are diagnostic only and are not
+  compared against the DQN smoke to rank algorithms.
+- Prepared a fixed study with five training seeds (7, 21, 42, 84, 2026), DQN and
+  tabular learning, 40,000 transitions each, interleaved sequential execution.
+- DQN full-study device is explicitly CUDA; tabular uses CPU. Environment-step
+  budgets match, but update counts, precision, hardware and algorithms differ.
+- Monitoring: 30 movement seeds beginning at 100000, every 1000 steps; select
+  maximum mean discounted reward, earliest tie. All five selected runs retained.
+- Final movement seeds 900000 through 904999 are reserved now; the study runner
+  does not evaluate them. Sampled final assessment and exact-model evaluation of
+  frozen learned policies remain future work under the written protocol.
+- Added frozen file hashes, committed-plan enforcement, run indexing and artifact
+  hashes. Failed/running, duplicate, changed or unregistered matching runs stop
+  execution rather than being silently omitted or selected by score.
+- The plan becomes registered when reviewed files are committed to Git. No claim
+  of external preregistration is made. Prior archival and smoke inspection is
+  disclosed in the protocol.
+- Development: all 55 tests passed on CPU, including fixture-based orchestration
+  and resumption checks. No full training jobs or reserved final assessments were
+  executed during package development. Desktop tests and dry-run remain pending
+  at installation.
+
+## Desktop study-plan verification — 2026-12-28
+
+- All 55 tests passed in WSL; compilation completed successfully.
+- Dry-run verified ten sequential full-run commands.
+- Five seeds: 7, 21, 42, 84, 2026; DQN and tabular learning.
+- Each run receives 40,000 environment transitions.
+- Full training has not started at this verification point.
+- Reserved final-assessment scenarios remain unevaluated.
